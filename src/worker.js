@@ -129,15 +129,15 @@ function channelRow(env, t) {
   return env.CHANNEL_URL ? [[{ text: t.btnChannel, url: env.CHANNEL_URL }]] : [];
 }
 
+// People never see series names. The menu shows only the newest few guides by title;
+// everything else is found by typing the word they commented under the post.
+const NEWEST = 5;
+
 function menuKeyboard(env, lang) {
   const t = T[lang];
   const rows = [...siteRow(env, lang)];
-  for (const seriesKey of Object.keys(SERIES)) {
-    for (const [key, g] of Object.entries(GUIDES)) {
-      if (g.series !== seriesKey || !g[lang]) continue;
-      rows.push([{ text: `${SERIES[seriesKey][lang]} · ${g[lang].title}`, callback_data: `g:${key}` }]);
-    }
-  }
+  const keys = Object.keys(GUIDES).filter((k) => GUIDES[k][lang]).slice(-NEWEST).reverse();
+  for (const key of keys) rows.push([{ text: GUIDES[key][lang].title, callback_data: `g:${key}` }]);
   rows.push(...channelRow(env, t));
   rows.push([{ text: t.btnOther, callback_data: `l:${lang === "fa" ? "en" : "fa"}` }]);
   return rows;
@@ -159,10 +159,49 @@ async function sendMenu(env, chatId, lang, lead) {
   await send(env, chatId, `${lead ? lead + "\n\n" : ""}${hasGuides ? t.menu : t.empty}`, kb);
 }
 
+// The first thing anyone sees without a link: "what did you comment?"
+async function sendAsk(env, chatId, lang, lead) {
+  const t = T[lang];
+  const rows = [...siteRow(env, lang), ...channelRow(env, t),
+    [{ text: t.btnMenu, callback_data: "m" }],
+    [{ text: t.btnOther, callback_data: `l:${lang === "fa" ? "en" : "fa"}` }]];
+  await send(env, chatId, lead || t.welcome, rows);
+}
+
+// ---------- the comment word ----------
+// Same word in, same guide out, however it is typed: Arabic or Persian ye and kaf,
+// half-spaces, vowel marks, tatweel, punctuation, emoji, English case.
+export function norm(s) {
+  return String(s || "")
+    .replace(/[\u064A\u0649]/g, "\u06CC").replace(/\u0643/g, "\u06A9")
+    .replace(/[\u0623\u0625\u0622]/g, "\u0627").replace(/\u0629/g, "\u0647")
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+    .replace(/[\u200C\u200D\u200E\u200F]/g, " ")
+    .replace(/[^\p{L}\p{N} ]+/gu, " ")
+    .toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+// Finds the guide whose comment word the person typed. Whole words only, so "بو"
+// never matches "خوب". Returns { key, lang } or null.
+export function findByWord(text) {
+  const said = norm(text);
+  if (!said) return null;
+  const padded = ` ${said} `;
+  for (const [key, g] of Object.entries(GUIDES)) {
+    for (const lang of ["fa", "en"]) {
+      for (const w of (g[lang] && g[lang].keywords) || []) {
+        const k = norm(w);
+        if (k && padded.includes(` ${k} `)) return { key, lang };
+      }
+    }
+  }
+  return null;
+}
+
 async function sendGuide(env, chatId, lang, key) {
   const t = T[lang];
   const g = GUIDES[key] && GUIDES[key][lang];
-  if (!g) return sendMenu(env, chatId, lang, t.notFound);
+  if (!g) return sendAsk(env, chatId, lang, t.notFound);
   // Always a website button: the guide's own page when it is live, the site until then.
   const page = g.site || siteFor(env, lang);
   const rows = page ? [[{ text: t.btnFull, url: page }]] : [];
@@ -199,9 +238,8 @@ async function handle(update, env) {
       await setLang(env, msg.from.id, lang);
       return sendGuide(env, msg.chat.id, lang, key);
     }
-    const saved = await getLang(env, msg.from);
-    if (saved) return sendMenu(env, msg.chat.id, saved, T[saved].welcome);
-    return send(env, msg.chat.id, CHOOSE_LANG, langKeyboard());
+    const saved = (await getLang(env, msg.from)) || "fa";
+    return sendAsk(env, msg.chat.id, saved);
   }
 
   if (text === "/menu") {
@@ -214,6 +252,19 @@ async function handle(update, env) {
   }
 
   if (isAdmin) return onAdminMessage(msg, env);
+
+  // The word they commented under the post gets its guide straight away.
+  const hit = findByWord(text);
+  if (hit) {
+    await setLang(env, msg.from.id, hit.lang);
+    return sendGuide(env, msg.chat.id, hit.lang, hit.key);
+  }
+  // One or two words that match nothing: most likely a mistyped comment word, not a question.
+  const words = norm(text).split(" ").filter(Boolean).length;
+  if (text && words > 0 && words <= 2) {
+    const lang = (await getLang(env, msg.from)) || "fa";
+    return sendAsk(env, msg.chat.id, lang, T[lang].notFound);
+  }
   return onQuestion(msg, env);
 }
 
@@ -286,7 +337,7 @@ async function onCallback(cq, env) {
     if (lang !== "fa" && lang !== "en") return;
     await setLang(env, cq.from.id, lang);
     if (next) return sendGuide(env, chatId, lang, next);
-    return sendMenu(env, chatId, lang, `${T[lang].langSet}\n\n${T[lang].welcome}`);
+    return sendAsk(env, chatId, lang, `${T[lang].langSet}\n\n${T[lang].welcome}`);
   }
 
   // Channel posting: only Ehsan, only after he presses Post.

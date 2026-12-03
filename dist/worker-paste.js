@@ -10,6 +10,7 @@ var GUIDES = {
     series: "sayare",
     fa: {
       title: "\u0628\u0648\u06CC \u0628\u062F \u062F\u0647\u0646",
+      keywords: ["\u0628\u0648"],
       site: "",
       text: `\u0633\u0644\u0627\u0645! \u0627\u06CC\u0646\u0645 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u0628\u0648\u06CC \u062E\u0648\u0628 \u062F\u0647\u0646 \u{1F447}
 
@@ -25,6 +26,7 @@ var GUIDES = {
     },
     en: {
       title: "Bad breath",
+      keywords: ["breath"],
       site: "",
       text: `Here's your fresh breath plan \u{1F447}
 
@@ -43,6 +45,7 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
     series: "sayare",
     fa: {
       title: "\u062E\u0633\u062A\u06AF\u06CC \u0647\u0645\u06CC\u0634\u06AF\u06CC",
+      keywords: ["\u0627\u0646\u0631\u0698\u06CC"],
       site: "",
       text: `\u0627\u06CC\u0646\u0645 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u0627\u0646\u0631\u0698\u06CC \u{1F447}
 
@@ -58,6 +61,7 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
     },
     en: {
       title: "Always tired",
+      keywords: ["energy"],
       site: "",
       text: `Here's your energy plan \u{1F447}
 
@@ -77,28 +81,28 @@ If you've felt low most days for two weeks, talk to your GP. You're not alone.`
 // src/texts.js
 var T = {
   fa: {
-    welcome: "\u0633\u0644\u0627\u0645! \u0627\u06CC\u0646\u062C\u0627 \u0631\u0628\u0627\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9 \u0646\u0648\u0627 \u062A\u0648\u06CC \u0644\u0646\u062F\u0646\u0647. \u0627\u0632 \u0645\u0646\u0648\u06CC \u0632\u06CC\u0631 \u0631\u0627\u0647\u0646\u0645\u0627\u06CC \u0647\u0631 \u0645\u0648\u0636\u0648\u0639 \u0631\u0648 \u0628\u06AF\u06CC\u0631\u060C \u06CC\u0627 \u0633\u0624\u0627\u0644\u062A \u0631\u0648 \u0647\u0645\u06CC\u0646\u200C\u062C\u0627 \u0628\u0646\u0648\u06CC\u0633 \u062A\u0627 \u062E\u0648\u062F\u0645\u0648\u0646 \u062C\u0648\u0627\u0628\u062A \u0631\u0648 \u0628\u062F\u06CC\u0645.",
-    menu: "\u0631\u0627\u0647\u0646\u0645\u0627\u0647\u0627 \u{1F447}\n\u0627\u06CC\u0646\u062C\u0627 \u062E\u0644\u0627\u0635\u0647\u200C\u06CC \u0647\u0631 \u0631\u0627\u0647\u0646\u0645\u0627 \u0631\u0648 \u0645\u06CC\u200C\u06AF\u06CC\u0631\u06CC. \u0646\u0633\u062E\u0647\u200C\u06CC \u06A9\u0627\u0645\u0644 \u0648 \u0628\u0647\u200C\u0631\u0648\u0632 \u0647\u0645\u06CC\u0634\u0647 \u062A\u0648\u06CC \u0633\u0627\u06CC\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9\u0647.",
-    empty: "\u0647\u0646\u0648\u0632 \u0631\u0627\u0647\u0646\u0645\u0627\u06CC\u06CC \u0627\u06CC\u0646\u062C\u0627 \u0646\u06CC\u0633\u062A.",
-    notFound: "\u0627\u06CC\u0646 \u0631\u0627\u0647\u0646\u0645\u0627 \u0631\u0648 \u067E\u06CC\u062F\u0627 \u0646\u06A9\u0631\u062F\u0645. \u0627\u0632 \u0645\u0646\u0648\u06CC \u0632\u06CC\u0631 \u0627\u0646\u062A\u062E\u0627\u0628 \u06A9\u0646 \u{1F447}",
-    after: "\u0627\u06CC\u0646 \u062E\u0644\u0627\u0635\u0647\u200C\u0633\u062A. \u06A9\u0627\u0645\u0644\u200C\u062A\u0631\u06CC\u0646 \u0648 \u0628\u0647\u200C\u0631\u0648\u0632\u062A\u0631\u06CC\u0646 \u0646\u0633\u062E\u0647 \u0647\u0645\u06CC\u0634\u0647 \u062A\u0648\u06CC \u0633\u0627\u06CC\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9\u0647 \u{1F447}\n\u0633\u0624\u0627\u0644\u06CC \u0647\u0645 \u062F\u0627\u0634\u062A\u06CC \u0647\u0645\u06CC\u0646\u200C\u062C\u0627 \u0628\u0646\u0648\u06CC\u0633\u060C \u062E\u0648\u062F\u0645\u0648\u0646 \u062C\u0648\u0627\u0628 \u0645\u06CC\u200C\u062F\u06CC\u0645.",
+    welcome: "\u0633\u0644\u0627\u0645 \u{1F338} \u0628\u0647 \u0631\u0628\u0627\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9 \u0646\u0648\u0627 \u062E\u0648\u0634 \u0627\u0648\u0645\u062F\u06CC.\n\n\u0632\u06CC\u0631 \u067E\u0633\u062A \u0686\u06CC \u06A9\u0627\u0645\u0646\u062A \u06A9\u0631\u062F\u06CC\u061F \u0647\u0645\u0648\u0646 \u06A9\u0644\u0645\u0647 \u0631\u0648 \u0627\u06CC\u0646\u062C\u0627 \u0628\u0646\u0648\u06CC\u0633 \u062A\u0627 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u0634 \u0631\u0648 \u0628\u0631\u0627\u062A \u0628\u0641\u0631\u0633\u062A\u06CC\u0645 \u{1F447}\n\n\u0633\u0624\u0627\u0644 \u062F\u0627\u0631\u06CC\u061F \u06A9\u0627\u0645\u0644 \u0628\u0646\u0648\u06CC\u0633\u060C \u062E\u0648\u062F\u0645\u0648\u0646 \u062C\u0648\u0627\u0628 \u0645\u06CC\u200C\u062F\u06CC\u0645.",
+    menu: "\u062A\u0627\u0632\u0647\u200C\u062A\u0631\u06CC\u0646 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u0647\u0627 \u{1F447}\n\u0628\u0631\u0627\u06CC \u0628\u0642\u06CC\u0647\u060C \u0647\u0645\u0648\u0646 \u06A9\u0644\u0645\u0647\u200C\u0627\u06CC \u06A9\u0647 \u0632\u06CC\u0631 \u067E\u0633\u062A \u06A9\u0627\u0645\u0646\u062A \u06A9\u0631\u062F\u06CC \u0631\u0648 \u0627\u06CC\u0646\u062C\u0627 \u0628\u0646\u0648\u06CC\u0633.",
+    empty: "\u0632\u06CC\u0631 \u067E\u0633\u062A \u0686\u06CC \u06A9\u0627\u0645\u0646\u062A \u06A9\u0631\u062F\u06CC\u061F \u0647\u0645\u0648\u0646 \u06A9\u0644\u0645\u0647 \u0631\u0648 \u0627\u06CC\u0646\u062C\u0627 \u0628\u0646\u0648\u06CC\u0633 \u{1F447}",
+    notFound: "\u0627\u06CC\u0646 \u06A9\u0644\u0645\u0647 \u0631\u0648 \u067E\u06CC\u062F\u0627 \u0646\u06A9\u0631\u062F\u0645 \u{1F914}\n\u0647\u0645\u0648\u0646 \u06A9\u0644\u0645\u0647\u200C\u0627\u06CC \u06A9\u0647 \u0632\u06CC\u0631 \u067E\u0633\u062A \u06A9\u0627\u0645\u0646\u062A \u06A9\u0631\u062F\u06CC \u0631\u0648 \u0628\u0646\u0648\u06CC\u0633. \u0627\u06AF\u0647 \u0633\u0624\u0627\u0644 \u062F\u0627\u0631\u06CC\u060C \u06A9\u0627\u0645\u0644\u200C\u062A\u0631 \u0628\u0646\u0648\u06CC\u0633 \u062A\u0627 \u062E\u0648\u062F\u0645\u0648\u0646 \u062C\u0648\u0627\u0628 \u0628\u062F\u06CC\u0645.",
+    after: "\u0627\u06CC\u0646 \u062E\u0644\u0627\u0635\u0647\u200C\u0633\u062A. \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u06A9\u0627\u0645\u0644 \u062F\u0631\u0645\u0627\u0646\u06CC \u0648 \u0647\u0645\u0647\u200C\u06CC \u062C\u0632\u0626\u06CC\u0627\u062A \u062A\u0648\u06CC \u0633\u0627\u06CC\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9\u0647 \u{1F447}\n\u0633\u0624\u0627\u0644\u06CC \u062F\u0627\u0634\u062A\u06CC \u0647\u0645\u06CC\u0646\u200C\u062C\u0627 \u0628\u0646\u0648\u06CC\u0633\u060C \u062E\u0648\u062F\u0645\u0648\u0646 \u062C\u0648\u0627\u0628 \u0645\u06CC\u200C\u062F\u06CC\u0645.",
     received: "\u067E\u06CC\u0627\u0645\u062A \u0631\u0633\u06CC\u062F \u2705 \u062C\u0648\u0627\u0628\u0634 \u0631\u0648 \u0647\u0645\u06CC\u0646\u200C\u062C\u0627 \u0628\u0631\u0627\u062A \u0645\u06CC\u200C\u0641\u0631\u0633\u062A\u06CC\u0645. \u0627\u06AF\u0647 \u0628\u0631\u0627\u06CC \u062F\u0631\u0645\u0627\u0646 \u0627\u0648\u0645\u062F\u06CC \u06A9\u0644\u06CC\u0646\u06CC\u06A9\u060C \u0645\u0639\u0645\u0648\u0644\u0627\u064B \u0647\u0645\u0648\u0646 \u0631\u0648\u0632\u0650 \u0645\u0634\u0627\u0648\u0631\u0647 \u0645\u06CC\u200C\u0634\u0647 \u062F\u0631\u0645\u0627\u0646 \u0631\u0648 \u0647\u0645 \u0627\u0646\u062C\u0627\u0645 \u062F\u0627\u062F.\n\n\u062A\u0627 \u062C\u0648\u0627\u0628 \u0628\u062F\u06CC\u0645\u060C \u06CC\u0647 \u0633\u0631 \u0628\u0647 \u0633\u0627\u06CC\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9 \u0628\u0632\u0646 \u{1F447}",
-    btnFull: "\u{1F310} \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u06A9\u0627\u0645\u0644 \u062A\u0648\u06CC \u0633\u0627\u06CC\u062A",
-    btnMenu: "\u{1F4DA} \u0647\u0645\u0647\u200C\u06CC \u0631\u0627\u0647\u0646\u0645\u0627\u0647\u0627",
+    btnFull: "\u{1F310} \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u06A9\u0627\u0645\u0644 \u062F\u0631\u0645\u0627\u0646\u06CC",
+    btnMenu: "\u{1F195} \u062A\u0627\u0632\u0647\u200C\u062A\u0631\u06CC\u0646 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u0647\u0627",
     btnSite: "\u{1F310} \u0633\u0627\u06CC\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9",
     btnChannel: "\u{1F4E2} \u06A9\u0627\u0646\u0627\u0644 \u062A\u0644\u06AF\u0631\u0627\u0645",
     btnOther: "\u{1F30D} English",
     langSet: "\u0632\u0628\u0627\u0646: \u0641\u0627\u0631\u0633\u06CC \u2705"
   },
   en: {
-    welcome: "Hi! This is the Nova Beauty Clinic bot in London. Pick a guide from the menu below, or type your question here and we'll answer it ourselves.",
-    menu: "Guides \u{1F447}\nHere you get the short version of each guide. The full, up-to-date version is always on the clinic website.",
-    empty: "No guides here yet.",
-    notFound: "I couldn't find that guide. Pick one from the menu below \u{1F447}",
+    welcome: "Hi \u{1F338} Welcome to the Nova Beauty Clinic bot.\n\nWhat word did you comment under the post? Type it here and we'll send you its plan \u{1F447}\n\nGot a question? Write it in full and we'll answer it ourselves.",
+    menu: "Newest plans \u{1F447}\nFor anything else, type the word you commented under the post.",
+    empty: "What word did you comment under the post? Type it here \u{1F447}",
+    notFound: "I couldn't find that word \u{1F914}\nType the word you commented under the post. If it's a question, write it in full and we'll answer it ourselves.",
     after: "This is the short version. The full, up-to-date guide is always on the clinic website \u{1F447}\nGot a question? Type it here and we'll answer it ourselves.",
     received: "Got your message \u2705 We'll reply here. If you come in for a treatment, it can usually be done the same day as your consultation.\n\nWhile you wait, have a look at the clinic website \u{1F447}",
-    btnFull: "\u{1F310} Full plan on our website",
-    btnMenu: "\u{1F4DA} All guides",
+    btnFull: "\u{1F310} Full treatment plan",
+    btnMenu: "\u{1F195} Newest plans",
     btnSite: "\u{1F310} Clinic website",
     btnChannel: "\u{1F4E2} Telegram channel",
     btnOther: "\u{1F30D} \u0641\u0627\u0631\u0633\u06CC",
@@ -111,7 +115,7 @@ var BOT_INFO = {
     short: "\u0631\u0627\u0647\u0646\u0645\u0627\u06CC \u06A9\u0627\u0645\u0644 \u067E\u0633\u062A\u200C\u0647\u0627\u06CC \u06A9\u0644\u06CC\u0646\u06CC\u06A9 \u0646\u0648\u0627\u060C \u0644\u0646\u062F\u0646",
     long: "\u0631\u0627\u0647\u0646\u0645\u0627\u06CC \u06A9\u0627\u0645\u0644 \u0647\u0631 \u067E\u0633\u062A \u06A9\u0644\u06CC\u0646\u06CC\u06A9 \u0646\u0648\u0627 \u0631\u0648 \u0627\u06CC\u0646\u062C\u0627 \u0628\u06AF\u06CC\u0631. \u0633\u0624\u0627\u0644\u062A \u0631\u0648 \u0647\u0645 \u0628\u0646\u0648\u06CC\u0633\u060C \u062E\u0648\u062F\u0645\u0648\u0646 \u062C\u0648\u0627\u0628 \u0645\u06CC\u200C\u062F\u06CC\u0645.",
     commands: [
-      ["menu", "\u0647\u0645\u0647\u200C\u06CC \u0631\u0627\u0647\u0646\u0645\u0627\u0647\u0627"],
+      ["menu", "\u062A\u0627\u0632\u0647\u200C\u062A\u0631\u06CC\u0646 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u0647\u0627"],
       ["lang", "\u062A\u063A\u06CC\u06CC\u0631 \u0632\u0628\u0627\u0646"]
     ]
   },
@@ -119,7 +123,7 @@ var BOT_INFO = {
     short: "Full guides for Nova Beauty Clinic posts, London",
     long: "Get the full guide for every Nova Beauty Clinic post here. Type a question and we'll answer it ourselves.",
     commands: [
-      ["menu", "All guides"],
+      ["menu", "Newest plans"],
       ["lang", "Change language"]
     ]
   }
@@ -224,15 +228,12 @@ function siteRow(env, lang) {
 function channelRow(env, t) {
   return env.CHANNEL_URL ? [[{ text: t.btnChannel, url: env.CHANNEL_URL }]] : [];
 }
+var NEWEST = 5;
 function menuKeyboard(env, lang) {
   const t = T[lang];
   const rows = [...siteRow(env, lang)];
-  for (const seriesKey of Object.keys(SERIES2)) {
-    for (const [key, g] of Object.entries(GUIDES2)) {
-      if (g.series !== seriesKey || !g[lang]) continue;
-      rows.push([{ text: `${SERIES2[seriesKey][lang]} \xB7 ${g[lang].title}`, callback_data: `g:${key}` }]);
-    }
-  }
+  const keys = Object.keys(GUIDES2).filter((k) => GUIDES2[k][lang]).slice(-NEWEST).reverse();
+  for (const key of keys) rows.push([{ text: GUIDES2[key][lang].title, callback_data: `g:${key}` }]);
   rows.push(...channelRow(env, t));
   rows.push([{ text: t.btnOther, callback_data: `l:${lang === "fa" ? "en" : "fa"}` }]);
   return rows;
@@ -249,10 +250,37 @@ async function sendMenu(env, chatId, lang, lead) {
   const hasGuides = kb.some((r) => r[0].callback_data && r[0].callback_data.startsWith("g:"));
   await send(env, chatId, `${lead ? lead + "\n\n" : ""}${hasGuides ? t.menu : t.empty}`, kb);
 }
+async function sendAsk(env, chatId, lang, lead) {
+  const t = T[lang];
+  const rows = [
+    ...siteRow(env, lang),
+    ...channelRow(env, t),
+    [{ text: t.btnMenu, callback_data: "m" }],
+    [{ text: t.btnOther, callback_data: `l:${lang === "fa" ? "en" : "fa"}` }]
+  ];
+  await send(env, chatId, lead || t.welcome, rows);
+}
+function norm(s) {
+  return String(s || "").replace(/[\u064A\u0649]/g, "\u06CC").replace(/\u0643/g, "\u06A9").replace(/[\u0623\u0625\u0622]/g, "\u0627").replace(/\u0629/g, "\u0647").replace(/[\u064B-\u0652\u0670\u0640]/g, "").replace(/[\u200C\u200D\u200E\u200F]/g, " ").replace(/[^\p{L}\p{N} ]+/gu, " ").toLowerCase().replace(/\s+/g, " ").trim();
+}
+function findByWord(text) {
+  const said = norm(text);
+  if (!said) return null;
+  const padded = ` ${said} `;
+  for (const [key, g] of Object.entries(GUIDES2)) {
+    for (const lang of ["fa", "en"]) {
+      for (const w of g[lang] && g[lang].keywords || []) {
+        const k = norm(w);
+        if (k && padded.includes(` ${k} `)) return { key, lang };
+      }
+    }
+  }
+  return null;
+}
 async function sendGuide(env, chatId, lang, key) {
   const t = T[lang];
   const g = GUIDES2[key] && GUIDES2[key][lang];
-  if (!g) return sendMenu(env, chatId, lang, t.notFound);
+  if (!g) return sendAsk(env, chatId, lang, t.notFound);
   const page = g.site || siteFor(env, lang);
   const rows = page ? [[{ text: t.btnFull, url: page }]] : [];
   rows.push(...channelRow(env, t));
@@ -282,9 +310,8 @@ async function handle(update, env) {
       await setLang(env, msg.from.id, lang);
       return sendGuide(env, msg.chat.id, lang, key);
     }
-    const saved = await getLang(env, msg.from);
-    if (saved) return sendMenu(env, msg.chat.id, saved, T[saved].welcome);
-    return send(env, msg.chat.id, CHOOSE_LANG, langKeyboard());
+    const saved = await getLang(env, msg.from) || "fa";
+    return sendAsk(env, msg.chat.id, saved);
   }
   if (text === "/menu") {
     const lang = await getLang(env, msg.from) || "fa";
@@ -294,6 +321,16 @@ async function handle(update, env) {
     return send(env, msg.chat.id, CHOOSE_LANG, langKeyboard());
   }
   if (isAdmin) return onAdminMessage(msg, env);
+  const hit = findByWord(text);
+  if (hit) {
+    await setLang(env, msg.from.id, hit.lang);
+    return sendGuide(env, msg.chat.id, hit.lang, hit.key);
+  }
+  const words = norm(text).split(" ").filter(Boolean).length;
+  if (text && words > 0 && words <= 2) {
+    const lang = await getLang(env, msg.from) || "fa";
+    return sendAsk(env, msg.chat.id, lang, T[lang].notFound);
+  }
   return onQuestion(msg, env);
 }
 async function onQuestion(msg, env) {
@@ -359,7 +396,7 @@ async function onCallback(cq, env) {
     if (lang !== "fa" && lang !== "en") return;
     await setLang(env, cq.from.id, lang);
     if (next) return sendGuide(env, chatId, lang, next);
-    return sendMenu(env, chatId, lang, `${T[lang].langSet}
+    return sendAsk(env, chatId, lang, `${T[lang].langSet}
 
 ${T[lang].welcome}`);
   }
@@ -383,5 +420,7 @@ ${T[lang].welcome}`);
   }
 }
 export {
-  worker_default as default
+  worker_default as default,
+  findByWord,
+  norm
 };

@@ -1,48 +1,62 @@
 {
- "series": {
-  "react": {
-   "fa": "ری‌اکت",
-   "en": "REACT"
+  "series": {
+    "react": {
+      "fa": "ری‌اکت",
+      "en": "REACT"
+    },
+    "nila": {
+      "fa": "نیلا",
+      "en": "NILA"
+    },
+    "clay": {
+      "fa": "کِلِی",
+      "en": "CLAY"
+    },
+    "sayare": {
+      "fa": "سیاره",
+      "en": "SAYARE"
+    }
   },
-  "nila": {
-   "fa": "نیلا",
-   "en": "NILA"
-  },
-  "clay": {
-   "fa": "کِلِی",
-   "en": "CLAY"
-  },
-  "sayare": {
-   "fa": "سیاره",
-   "en": "SAYARE"
+  "guides": {
+    "boo": {
+      "series": "sayare",
+      "fa": {
+        "title": "بوی بد دهن",
+        "keywords": [
+          "بو",
+          "بوی دهن",
+          "بوی دهان"
+        ],
+        "site": "",
+        "text": "سلام! اینم برنامه‌ی بوی خوب دهن 👇\n\n۱. صبح و شب دو دقیقه مسواک بزن، با خمیردندون فلورایددار. بعدش فقط تف کن، آب نکش\n۲. هر شب نخ دندون یا مسواک بین‌دندونی\n۳. هر صبح زبونت رو با زبون‌پاک‌کن تمیز کن\n۴. آب زیاد بخور و آدامس بی‌قند بجو تا دهنت خشک نشه\n۵. دندون مصنوعی داری؟ هر شب درش بیار و بشورش\n۶. سیگار بوی دهن رو چند برابر می‌کنه\n۷. چکاپ دندون‌پزشکی رو عقب ننداز\n\nاگه لثه‌ت خون میاد، دندونت سوراخ شده یا با همه‌ی اینا بو نمی‌ره، حتماً برو پیش دندون‌پزشک یا پزشک عمومی."
+      },
+      "en": {
+        "title": "Bad breath",
+        "keywords": [
+          "breath"
+        ],
+        "site": "",
+        "text": "Here's your fresh breath plan 👇\n\n1. Brush for two minutes morning and night with a fluoride toothpaste. Spit afterwards, don't rinse\n2. Floss or use interdental brushes every night\n3. Clean your tongue with a tongue scraper every morning\n4. Drink plenty of water and chew sugar-free gum so your mouth doesn't dry out\n5. Wear dentures? Take them out every night and clean them\n6. Smoking makes breath smell much worse\n7. Don't put off your dental check-up\n\nIf your gums bleed, a tooth has a hole, or the smell stays after all this, see a dentist or your GP."
+      }
+    },
+    "energy": {
+      "series": "sayare",
+      "fa": {
+        "title": "خستگی همیشگی",
+        "keywords": [
+          "انرژی"
+        ],
+        "site": "",
+        "text": "اینم برنامه‌ی انرژی 👇\n\n۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت. یه ساعت قبل خواب گوشی کنار\n۲. صبحونه با پروتئین و فیبر، نه شیرینی\n۳. قهوه فقط تا ظهر، آب کل روز\n۴. هر روز ۱۰ دقیقه بیرون زیر نور روز، با کمی پیاده‌روی\n۵. غذای آهن‌دار: عدس، اسفناج، گوشت قرمز\n۶. خروپف بلند یا قطع شدن نفس توی خواب؟ برو پیش پزشک عمومی\n۷. چند هفته‌ست خسته‌ای؟ آزمایش خون: آهن، تیروئید، B12، ویتامین D، قند\n\nاگه دو هفته‌ست بیشتر روزها دلت گرفته، با پزشکت حرف بزن. تو تنها نیستی."
+      },
+      "en": {
+        "title": "Always tired",
+        "keywords": [
+          "energy"
+        ],
+        "site": "",
+        "text": "Here's your energy plan 👇\n\n1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed\n2. Breakfast with protein and fibre, not sweets\n3. Coffee only until midday, water all day\n4. 10 minutes outside in daylight every day, with a short walk\n5. Iron-rich food: lentils, spinach, red meat\n6. Loud snoring or pauses in your breathing at night? See your GP\n7. Tired for several weeks? Ask for a blood test: iron, thyroid, B12, vitamin D, sugar\n\nIf you've felt low most days for two weeks, talk to your GP. You're not alone."
+      }
+    }
   }
- },
- "guides": {
-  "boo": {
-   "series": "sayare",
-   "fa": {
-    "title": "بوی بد دهن",
-    "site": "",
-    "text": "سلام! اینم برنامه‌ی بوی خوب دهن 👇\n\n۱. صبح و شب دو دقیقه مسواک بزن، با خمیردندون فلورایددار. بعدش فقط تف کن، آب نکش\n۲. هر شب نخ دندون یا مسواک بین‌دندونی\n۳. هر صبح زبونت رو با زبون‌پاک‌کن تمیز کن\n۴. آب زیاد بخور و آدامس بی‌قند بجو تا دهنت خشک نشه\n۵. دندون مصنوعی داری؟ هر شب درش بیار و بشورش\n۶. سیگار بوی دهن رو چند برابر می‌کنه\n۷. چکاپ دندون‌پزشکی رو عقب ننداز\n\nاگه لثه‌ت خون میاد، دندونت سوراخ شده یا با همه‌ی اینا بو نمی‌ره، حتماً برو پیش دندون‌پزشک یا پزشک عمومی."
-   },
-   "en": {
-    "title": "Bad breath",
-    "site": "",
-    "text": "Here's your fresh breath plan 👇\n\n1. Brush for two minutes morning and night with a fluoride toothpaste. Spit afterwards, don't rinse\n2. Floss or use interdental brushes every night\n3. Clean your tongue with a tongue scraper every morning\n4. Drink plenty of water and chew sugar-free gum so your mouth doesn't dry out\n5. Wear dentures? Take them out every night and clean them\n6. Smoking makes breath smell much worse\n7. Don't put off your dental check-up\n\nIf your gums bleed, a tooth has a hole, or the smell stays after all this, see a dentist or your GP."
-   }
-  },
-  "energy": {
-   "series": "sayare",
-   "fa": {
-    "title": "خستگی همیشگی",
-    "site": "",
-    "text": "اینم برنامه‌ی انرژی 👇\n\n۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت. یه ساعت قبل خواب گوشی کنار\n۲. صبحونه با پروتئین و فیبر، نه شیرینی\n۳. قهوه فقط تا ظهر، آب کل روز\n۴. هر روز ۱۰ دقیقه بیرون زیر نور روز، با کمی پیاده‌روی\n۵. غذای آهن‌دار: عدس، اسفناج، گوشت قرمز\n۶. خروپف بلند یا قطع شدن نفس توی خواب؟ برو پیش پزشک عمومی\n۷. چند هفته‌ست خسته‌ای؟ آزمایش خون: آهن، تیروئید، B12، ویتامین D، قند\n\nاگه دو هفته‌ست بیشتر روزها دلت گرفته، با پزشکت حرف بزن. تو تنها نیستی."
-   },
-   "en": {
-    "title": "Always tired",
-    "site": "",
-    "text": "Here's your energy plan 👇\n\n1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed\n2. Breakfast with protein and fibre, not sweets\n3. Coffee only until midday, water all day\n4. 10 minutes outside in daylight every day, with a short walk\n5. Iron-rich food: lentils, spinach, red meat\n6. Loud snoring or pauses in your breathing at night? See your GP\n7. Tired for several weeks? Ask for a blood test: iron, thyroid, B12, vitamin D, sugar\n\nIf you've felt low most days for two weeks, talk to your GP. You're not alone."
-   }
-  }
- }
 }

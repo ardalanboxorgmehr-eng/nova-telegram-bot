@@ -6,14 +6,14 @@ Rule: the website always holds the full, up-to-date information. The bot sends t
 
 What it does:
 1. Sends a guide from a link: t.me/NovaBeautyClinicBot?start=boo (Farsi) or ?start=boo_en (English)
-2. Menu of every guide, grouped by post type, with website and channel buttons
+2. Anyone who opens the bot without a link is asked what word they commented under the post. They type it and get that post's plan. The word is matched whole (so بو never matches خوب), with Arabic ye/kaf, half-spaces, marks and emoji ignored. One or two words that match nothing get a "type the word you commented" reply; longer messages go to you as a question. Series names (SAYARE, CLAY, NILA, REACT) are never shown to people; /menu shows only the 5 newest plans by title
 3. Posts to the channel @novacliniclondon only after you press Post
 4. Passes people's questions to you. Reply to their message in the bot and your answer goes back to them
 
 Runs free on a Cloudflare Worker. Nothing to pay.
 
 ## Adding a guide (no Cloudflare needed)
-Edit guides.json in this repo: add one entry under "guides" with a new key (letters and numbers only), its series (sayare, react, nila or clay), and fa/en {title, site, text}. Push to main. The bot picks it up within 5 minutes from
+Edit guides.json in this repo: add one entry under "guides" with a new key (letters and numbers only), its series (sayare, react, nila or clay, internal only), and fa/en {title, keywords, site, text}. keywords = the comment word from the post (plus any common spelling), the same word as the Blotato automation. Push to main. The bot picks it up within 5 minutes from
 https://raw.githubusercontent.com/ardalanboxorgmehr-eng/nova-telegram-bot/main/guides.json
 Chapar does this automatically for every @novabeautyclinic.london post (STEP 3D).
 
