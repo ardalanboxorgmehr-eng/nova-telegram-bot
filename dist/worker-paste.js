@@ -11,7 +11,7 @@ var GUIDES = {
     fa: {
       title: "\u0628\u0648\u06CC \u0628\u062F \u062F\u0647\u0646",
       keywords: ["\u0628\u0648", "\u0628\u0648\u06CC \u062F\u0647\u0646", "\u0628\u0648\u06CC \u062F\u0647\u0627\u0646", "\u0645\u0633\u0648\u0627\u06A9"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
       text: `\u0633\u0644\u0627\u0645! \u0627\u06CC\u0646\u0645 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u0628\u0648\u06CC \u062E\u0648\u0628 \u062F\u0647\u0646 \u{1F447}
 
 \u06F1. \u0635\u0628\u062D \u0648 \u0634\u0628 \u062F\u0648 \u062F\u0642\u06CC\u0642\u0647 \u0645\u0633\u0648\u0627\u06A9 \u0628\u0632\u0646\u060C \u0628\u0627 \u062E\u0645\u06CC\u0631\u062F\u0646\u062F\u0648\u0646 \u0641\u0644\u0648\u0631\u0627\u06CC\u062F\u062F\u0627\u0631. \u0628\u0639\u062F\u0634 \u0641\u0642\u0637 \u062A\u0641 \u06A9\u0646\u060C \u0622\u0628 \u0646\u06A9\u0634
@@ -27,7 +27,7 @@ var GUIDES = {
     en: {
       title: "Bad breath",
       keywords: ["breath"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
       text: `Here's your fresh breath plan \u{1F447}
 
 1. Brush for two minutes morning and night with a fluoride toothpaste. Spit afterwards, don't rinse

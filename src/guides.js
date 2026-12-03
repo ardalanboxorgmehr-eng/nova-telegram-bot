@@ -17,7 +17,7 @@ export const GUIDES = {
     fa: {
       title: "بوی بد دهن",
       keywords: ["بو", "بوی دهن", "بوی دهان", "مسواک"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
       text: `سلام! اینم برنامه‌ی بوی خوب دهن 👇
 
 ۱. صبح و شب دو دقیقه مسواک بزن، با خمیردندون فلورایددار. بعدش فقط تف کن، آب نکش
@@ -33,7 +33,7 @@ export const GUIDES = {
     en: {
       title: "Bad breath",
       keywords: ["breath"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
       text: `Here's your fresh breath plan 👇
 
 1. Brush for two minutes morning and night with a fluoride toothpaste. Spit afterwards, don't rinse
