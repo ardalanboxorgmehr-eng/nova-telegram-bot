@@ -60,6 +60,67 @@
         "site": "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
         "text": "Here's your energy plan 👇\n\n1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed\n2. Breakfast with protein and fibre, not sweets\n3. Coffee only until midday, water all day\n4. 10 minutes outside in daylight every day, with a short walk\n5. Iron-rich food: lentils, spinach, red meat\n6. Loud snoring or pauses in your breathing at night? See your GP\n7. Tired for several weeks? Ask for a blood test: iron, thyroid, B12, vitamin D, sugar\n\nIf you've felt low most days for two weeks, talk to your GP. You're not alone."
       }
+    },
+    "filler": {
+      "series": "clay",
+      "fa": {
+        "title": "فیلر زیاد",
+        "keywords": [
+          "فیلر"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
+        "text": "اینم برنامه‌ی فیلر درست 👇\n\n۱. هدف «خودت، سرحال‌تر»ه، نه یه آدم دیگه. یه عکس قدیمیت رو برای مقایسه نگه دار\n۲. تزریق‌کننده باید پزشک یا پرستار دارای مجوز تجویز باشه و هیالورونیداز توی کلینیکش داشته باشه\n۳. اسم دقیق فیلر و شماره‌ی سری ساختش رو بپرس و برچسبش رو بگیر\n۴. بار اول کم شروع کن؛ برای لب معمولاً نیم تا یه سی‌سی\n۵. دو هفته صبر کن تا ورم بخوابه، بعد درباره‌ی اضافه کردن تصمیم بگیر\n۶. فیلر ممکنه سال‌ها بمونه؛ قبل از هر تزریق دوباره، معاینه شو\n۷. زیادی شده؟ فیلر هیالورونیک اسید با هیالورونیداز حل می‌شه، پیش یه پزشک باتجربه\n\nدرد شدید، سفید یا کبود شدن پوست، یا هر تغییری توی دیدت بعد از تزریق اورژانسه. همون لحظه به تزریق‌کننده خبر بده یا برو اورژانس."
+      },
+      "en": {
+        "title": "Too much filler",
+        "keywords": [
+          "filler"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
+        "text": "Here's your filler plan 👇\n\n1. The goal is you on a good day, not someone else. Keep an old photo to compare\n2. Your injector should be a prescribing doctor or nurse with hyaluronidase in the clinic\n3. Ask for the exact filler name and batch number, and keep the sticker\n4. Start small the first time; for lips usually half to one ml\n5. Wait two weeks for the swelling to settle before deciding on more\n6. Filler can last years; get checked before every top-up\n7. Too much? Hyaluronic acid filler can be dissolved with hyaluronidase by an experienced clinician\n\nSevere pain, skin going white or dusky, or any change in your vision after filler is an emergency. Tell your injector straight away or go to A&E."
+      }
+    },
+    "blackheads": {
+      "series": "nila",
+      "fa": {
+        "title": "سرسیاه",
+        "keywords": [
+          "سرسیاه",
+          "سر سیاه"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
+        "text": "اینم برنامه‌ی سرسیاه 👇\n\n۱. فشار نده و نوار بینی نزن؛ رد قرمز و قهوه‌ای می‌ذاره\n۲. شب‌ها شوینده‌ی سالیسیلیک اسید ۲ درصد، یه دقیقه روی پوست بمونه بعد بشور\n۳. بعدش رتینول به اندازه‌ی یه نخود، اولش هفته‌ای ۲ تا ۳ شب\n۴. یه مرطوب‌کننده‌ی سبک و غیرمنفذبند\n۵. صبح‌ها ضدآفتاب SPF ۳۰ یا بیشتر، حتی وقتی هوا ابریه\n۶. ۸ تا ۱۲ هفته صبر کن؛ پوست تقریباً ماهی یه بار نو می‌شه\n۷. زودتر می‌خوای؟ Hydrafacial یا لایه‌برداری کمک می‌کنه، ولی روتین خونه رو ول نکن\n\nباردار هستی، قصدش رو داری یا شیر می‌دی؟ رتینول رو کنار بذار. با ۳ ماه روتین درست بهتر نشدی؟ وقت معاینه و درمان نسخه‌ایه."
+      },
+      "en": {
+        "title": "Blackheads",
+        "keywords": [
+          "blackheads",
+          "blackhead"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
+        "text": "Here's your blackheads plan 👇\n\n1. Don't squeeze and skip nose strips; they leave red and brown marks\n2. At night, a 2% salicylic acid cleanser, left on for a minute before rinsing\n3. Then a pea-sized amount of retinol, 2 to 3 nights a week to start\n4. A light, non-comedogenic moisturiser\n5. In the morning, SPF 30 or higher, even when it's cloudy\n6. Give it 8 to 12 weeks; skin renews about once a month\n7. Want faster results? A Hydrafacial or a peel helps, but keep the home routine\n\nPregnant, trying or breastfeeding? Leave retinol out. Not better after 3 months of a good routine? Time for an assessment and prescription options."
+      }
+    },
+    "scars": {
+      "series": "react",
+      "fa": {
+        "title": "جای جوش",
+        "keywords": [
+          "اسکار",
+          "جای جوش"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
+        "text": "اینم برنامه‌ی جای جوش 👇\n\n۱. تا جوش فعال داری، اول اون درمان بشه؛ وگرنه جای جدید درست می‌شه\n۲. رد قرمز یا قهوه‌ای صاف، جای جوش نیست؛ با ضدآفتاب و زمان کم‌رنگ می‌شه\n۳. آیس‌پیک، یعنی سوراخ ریز و عمیق: TCA CROSS یا پانچ\n۴. باکس‌کار، یعنی گودی با لبه‌ی تیز: لیزر فرکشنال CO2\n۵. رولینگ، یعنی موج‌دار و کشیده از زیر: سابسیژن\n۶. پوست ما ایرانی‌ها زودتر لک می‌گیره؛ قبل از لیزر آماده‌سازی، بعدش ضدآفتاب هر روز\n۷. معمولاً ۳ تا ۶ جلسه با فاصله‌ی حدود یه ماه؛ نتیجه‌ی اصلی چند ماه بعد معلوم می‌شه\n\nجای جوش پاک نمی‌شه، صاف‌تر می‌شه. جای جوش برجسته درمانش فرق داره و باید معاینه بشه."
+      },
+      "en": {
+        "title": "Acne scars",
+        "keywords": [
+          "scar",
+          "scars"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
+        "text": "Here's your acne scars plan 👇\n\n1. While you still have active acne, treat that first, or new scars form\n2. Flat red or brown marks are not scars; sunscreen and time fade them\n3. Ice pick, small deep holes: TCA CROSS or punch\n4. Boxcar, dips with sharp edges: fractional CO2 laser\n5. Rolling, wavy and tethered from below: subcision\n6. Olive and darker skin marks more easily; prepare the skin before laser, sunscreen every day after\n7. Usually 3 to 6 sessions about a month apart; the main result shows months later\n\nScars don't vanish, they get smoother. Raised scars are treated differently and need an assessment."
+      }
     }
   }
 }

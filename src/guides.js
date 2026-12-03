@@ -83,4 +83,109 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
 If you've felt low most days for two weeks, talk to your GP. You're not alone.`,
     },
   },
+  filler: {
+    series: "clay",
+    fa: {
+      title: "فیلر زیاد",
+      keywords: ["فیلر"],
+      site: "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
+      text: `اینم برنامه‌ی فیلر درست 👇
+
+۱. هدف «خودت، سرحال‌تر»ه، نه یه آدم دیگه. یه عکس قدیمیت رو برای مقایسه نگه دار
+۲. تزریق‌کننده باید پزشک یا پرستار دارای مجوز تجویز باشه و هیالورونیداز توی کلینیکش داشته باشه
+۳. اسم دقیق فیلر و شماره‌ی سری ساختش رو بپرس و برچسبش رو بگیر
+۴. بار اول کم شروع کن؛ برای لب معمولاً نیم تا یه سی‌سی
+۵. دو هفته صبر کن تا ورم بخوابه، بعد درباره‌ی اضافه کردن تصمیم بگیر
+۶. فیلر ممکنه سال‌ها بمونه؛ قبل از هر تزریق دوباره، معاینه شو
+۷. زیادی شده؟ فیلر هیالورونیک اسید با هیالورونیداز حل می‌شه، پیش یه پزشک باتجربه
+
+درد شدید، سفید یا کبود شدن پوست، یا هر تغییری توی دیدت بعد از تزریق اورژانسه. همون لحظه به تزریق‌کننده خبر بده یا برو اورژانس.`,
+    },
+    en: {
+      title: "Too much filler",
+      keywords: ["filler"],
+      site: "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
+      text: `Here's your filler plan 👇
+
+1. The goal is you on a good day, not someone else. Keep an old photo to compare
+2. Your injector should be a prescribing doctor or nurse with hyaluronidase in the clinic
+3. Ask for the exact filler name and batch number, and keep the sticker
+4. Start small the first time; for lips usually half to one ml
+5. Wait two weeks for the swelling to settle before deciding on more
+6. Filler can last years; get checked before every top-up
+7. Too much? Hyaluronic acid filler can be dissolved with hyaluronidase by an experienced clinician
+
+Severe pain, skin going white or dusky, or any change in your vision after filler is an emergency. Tell your injector straight away or go to A&E.`,
+    },
+  },
+  blackheads: {
+    series: "nila",
+    fa: {
+      title: "سرسیاه",
+      keywords: ["سرسیاه", "سر سیاه"],
+      site: "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
+      text: `اینم برنامه‌ی سرسیاه 👇
+
+۱. فشار نده و نوار بینی نزن؛ رد قرمز و قهوه‌ای می‌ذاره
+۲. شب‌ها شوینده‌ی سالیسیلیک اسید ۲ درصد، یه دقیقه روی پوست بمونه بعد بشور
+۳. بعدش رتینول به اندازه‌ی یه نخود، اولش هفته‌ای ۲ تا ۳ شب
+۴. یه مرطوب‌کننده‌ی سبک و غیرمنفذبند
+۵. صبح‌ها ضدآفتاب SPF ۳۰ یا بیشتر، حتی وقتی هوا ابریه
+۶. ۸ تا ۱۲ هفته صبر کن؛ پوست تقریباً ماهی یه بار نو می‌شه
+۷. زودتر می‌خوای؟ Hydrafacial یا لایه‌برداری کمک می‌کنه، ولی روتین خونه رو ول نکن
+
+باردار هستی، قصدش رو داری یا شیر می‌دی؟ رتینول رو کنار بذار. با ۳ ماه روتین درست بهتر نشدی؟ وقت معاینه و درمان نسخه‌ایه.`,
+    },
+    en: {
+      title: "Blackheads",
+      keywords: ["blackheads", "blackhead"],
+      site: "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
+      text: `Here's your blackheads plan 👇
+
+1. Don't squeeze and skip nose strips; they leave red and brown marks
+2. At night, a 2% salicylic acid cleanser, left on for a minute before rinsing
+3. Then a pea-sized amount of retinol, 2 to 3 nights a week to start
+4. A light, non-comedogenic moisturiser
+5. In the morning, SPF 30 or higher, even when it's cloudy
+6. Give it 8 to 12 weeks; skin renews about once a month
+7. Want faster results? A Hydrafacial or a peel helps, but keep the home routine
+
+Pregnant, trying or breastfeeding? Leave retinol out. Not better after 3 months of a good routine? Time for an assessment and prescription options.`,
+    },
+  },
+  scars: {
+    series: "react",
+    fa: {
+      title: "جای جوش",
+      keywords: ["اسکار", "جای جوش"],
+      site: "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
+      text: `اینم برنامه‌ی جای جوش 👇
+
+۱. تا جوش فعال داری، اول اون درمان بشه؛ وگرنه جای جدید درست می‌شه
+۲. رد قرمز یا قهوه‌ای صاف، جای جوش نیست؛ با ضدآفتاب و زمان کم‌رنگ می‌شه
+۳. آیس‌پیک، یعنی سوراخ ریز و عمیق: TCA CROSS یا پانچ
+۴. باکس‌کار، یعنی گودی با لبه‌ی تیز: لیزر فرکشنال CO2
+۵. رولینگ، یعنی موج‌دار و کشیده از زیر: سابسیژن
+۶. پوست ما ایرانی‌ها زودتر لک می‌گیره؛ قبل از لیزر آماده‌سازی، بعدش ضدآفتاب هر روز
+۷. معمولاً ۳ تا ۶ جلسه با فاصله‌ی حدود یه ماه؛ نتیجه‌ی اصلی چند ماه بعد معلوم می‌شه
+
+جای جوش پاک نمی‌شه، صاف‌تر می‌شه. جای جوش برجسته درمانش فرق داره و باید معاینه بشه.`,
+    },
+    en: {
+      title: "Acne scars",
+      keywords: ["scar", "scars"],
+      site: "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
+      text: `Here's your acne scars plan 👇
+
+1. While you still have active acne, treat that first, or new scars form
+2. Flat red or brown marks are not scars; sunscreen and time fade them
+3. Ice pick, small deep holes: TCA CROSS or punch
+4. Boxcar, dips with sharp edges: fractional CO2 laser
+5. Rolling, wavy and tethered from below: subcision
+6. Olive and darker skin marks more easily; prepare the skin before laser, sunscreen every day after
+7. Usually 3 to 6 sessions about a month apart; the main result shows months later
+
+Scars don't vanish, they get smoother. Raised scars are treated differently and need an assessment.`,
+    },
+  },
 };

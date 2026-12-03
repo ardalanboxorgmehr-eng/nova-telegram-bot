@@ -57,6 +57,9 @@ When a full-guide page goes live on the website, put its address in "site" and a
 ## Instagram DM buttons (Blotato)
 - EP01 بو: https://t.me/NovaBeautyClinicBot?start=boo
 - EP02 انرژی: https://t.me/NovaBeautyClinicBot?start=energy
+- CLAY-01 فیلر: https://t.me/NovaBeautyClinicBot?start=filler
+- NILA Mirror 01 سرسیاه: https://t.me/NovaBeautyClinicBot?start=blackheads
+- REACT acne scars اسکار: https://t.me/NovaBeautyClinicBot?start=scars
 
 ## Comment words, from 4 Dec 2026 (Ehsan)
 Every new post gets ONE short, simple word that is not inside other common words (Instagram matches "contains", so بو also catches خوب). Never the same word twice. The two first posts keep بو and انرژی.
