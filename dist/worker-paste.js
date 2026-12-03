@@ -46,7 +46,7 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
     fa: {
       title: "\u062E\u0633\u062A\u06AF\u06CC \u0647\u0645\u06CC\u0634\u06AF\u06CC",
       keywords: ["\u0627\u0646\u0631\u0698\u06CC", "\u062E\u0633\u062A\u06AF\u06CC"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
       text: `\u0627\u06CC\u0646\u0645 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u0627\u0646\u0631\u0698\u06CC \u{1F447}
 
 \u06F1. \u0647\u0631 \u0634\u0628 \u0633\u0631 \u06CC\u0647 \u0633\u0627\u0639\u062A \u0628\u062E\u0648\u0627\u0628\u060C \u06F7 \u062A\u0627 \u06F9 \u0633\u0627\u0639\u062A. \u06CC\u0647 \u0633\u0627\u0639\u062A \u0642\u0628\u0644 \u062E\u0648\u0627\u0628 \u06AF\u0648\u0634\u06CC \u06A9\u0646\u0627\u0631
@@ -62,7 +62,7 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
     en: {
       title: "Always tired",
       keywords: ["energy", "tired"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
       text: `Here's your energy plan \u{1F447}
 
 1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed

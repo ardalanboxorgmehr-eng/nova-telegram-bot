@@ -53,7 +53,7 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
     fa: {
       title: "خستگی همیشگی",
       keywords: ["انرژی", "خستگی"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
       text: `اینم برنامه‌ی انرژی 👇
 
 ۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت. یه ساعت قبل خواب گوشی کنار
@@ -69,7 +69,7 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
     en: {
       title: "Always tired",
       keywords: ["energy", "tired"],
-      site: "",
+      site: "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
       text: `Here's your energy plan 👇
 
 1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed
