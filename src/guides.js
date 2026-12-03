@@ -16,7 +16,7 @@ export const GUIDES = {
     series: "sayare",
     fa: {
       title: "بوی بد دهن",
-      keywords: ["بو"],
+      keywords: ["مسواک", "بو", "بوی دهن", "بوی دهان"],
       site: "",
       text: `سلام! اینم برنامه‌ی بوی خوب دهن 👇
 
@@ -51,8 +51,8 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
   energy: {
     series: "sayare",
     fa: {
-      title: "خستگی همیشگی",
-      keywords: ["انرژی"],
+      title: "خستگی",
+      keywords: ["خستگی", "انرژی"],
       site: "",
       text: `اینم برنامه‌ی انرژی 👇
 
@@ -67,8 +67,8 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
 اگه دو هفته‌ست بیشتر روزها دلت گرفته، با پزشکت حرف بزن. تو تنها نیستی.`,
     },
     en: {
-      title: "Always tired",
-      keywords: ["energy"],
+      title: "Tiredness",
+      keywords: ["tired", "energy"],
       site: "",
       text: `Here's your energy plan 👇
 
