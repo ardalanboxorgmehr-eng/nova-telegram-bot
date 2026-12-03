@@ -55,5 +55,8 @@ Copy a block in src/guides.js, give it a new key, rebuild dist/worker-paste.js
 When a full-guide page goes live on the website, put its address in "site" and a Full plan button appears.
 
 ## Instagram DM buttons (Blotato)
-- EP01 مسواک: https://t.me/NovaBeautyClinicBot?start=boo
-- EP02 خستگی: https://t.me/NovaBeautyClinicBot?start=energy
+- EP01 بو: https://t.me/NovaBeautyClinicBot?start=boo
+- EP02 انرژی: https://t.me/NovaBeautyClinicBot?start=energy
+
+## Comment words, from 4 Dec 2026 (Ehsan)
+Every new post gets ONE short, simple word that is not inside other common words (Instagram matches "contains", so بو also catches خوب). Never the same word twice. The two first posts keep بو and انرژی.

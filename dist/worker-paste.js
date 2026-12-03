@@ -10,7 +10,7 @@ var GUIDES = {
     series: "sayare",
     fa: {
       title: "\u0628\u0648\u06CC \u0628\u062F \u062F\u0647\u0646",
-      keywords: ["\u0645\u0633\u0648\u0627\u06A9", "\u0628\u0648", "\u0628\u0648\u06CC \u062F\u0647\u0646", "\u0628\u0648\u06CC \u062F\u0647\u0627\u0646"],
+      keywords: ["\u0628\u0648", "\u0628\u0648\u06CC \u062F\u0647\u0646", "\u0628\u0648\u06CC \u062F\u0647\u0627\u0646", "\u0645\u0633\u0648\u0627\u06A9"],
       site: "",
       text: `\u0633\u0644\u0627\u0645! \u0627\u06CC\u0646\u0645 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u0628\u0648\u06CC \u062E\u0648\u0628 \u062F\u0647\u0646 \u{1F447}
 
@@ -44,8 +44,8 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
   energy: {
     series: "sayare",
     fa: {
-      title: "\u062E\u0633\u062A\u06AF\u06CC",
-      keywords: ["\u062E\u0633\u062A\u06AF\u06CC", "\u0627\u0646\u0631\u0698\u06CC"],
+      title: "\u062E\u0633\u062A\u06AF\u06CC \u0647\u0645\u06CC\u0634\u06AF\u06CC",
+      keywords: ["\u0627\u0646\u0631\u0698\u06CC", "\u062E\u0633\u062A\u06AF\u06CC"],
       site: "",
       text: `\u0627\u06CC\u0646\u0645 \u0628\u0631\u0646\u0627\u0645\u0647\u200C\u06CC \u0627\u0646\u0631\u0698\u06CC \u{1F447}
 
@@ -60,8 +60,8 @@ If your gums bleed, a tooth has a hole, or the smell stays after all this, see a
 \u0627\u06AF\u0647 \u062F\u0648 \u0647\u0641\u062A\u0647\u200C\u0633\u062A \u0628\u06CC\u0634\u062A\u0631 \u0631\u0648\u0632\u0647\u0627 \u062F\u0644\u062A \u06AF\u0631\u0641\u062A\u0647\u060C \u0628\u0627 \u067E\u0632\u0634\u06A9\u062A \u062D\u0631\u0641 \u0628\u0632\u0646. \u062A\u0648 \u062A\u0646\u0647\u0627 \u0646\u06CC\u0633\u062A\u06CC.`
     },
     en: {
-      title: "Tiredness",
-      keywords: ["tired", "energy"],
+      title: "Always tired",
+      keywords: ["energy", "tired"],
       site: "",
       text: `Here's your energy plan \u{1F447}
 

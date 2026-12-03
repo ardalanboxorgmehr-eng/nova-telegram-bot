@@ -23,10 +23,10 @@
       "fa": {
         "title": "بوی بد دهن",
         "keywords": [
-          "مسواک",
           "بو",
           "بوی دهن",
-          "بوی دهان"
+          "بوی دهان",
+          "مسواک"
         ],
         "site": "",
         "text": "سلام! اینم برنامه‌ی بوی خوب دهن 👇\n\n۱. صبح و شب دو دقیقه مسواک بزن، با خمیردندون فلورایددار. بعدش فقط تف کن، آب نکش\n۲. هر شب نخ دندون یا مسواک بین‌دندونی\n۳. هر صبح زبونت رو با زبون‌پاک‌کن تمیز کن\n۴. آب زیاد بخور و آدامس بی‌قند بجو تا دهنت خشک نشه\n۵. دندون مصنوعی داری؟ هر شب درش بیار و بشورش\n۶. سیگار بوی دهن رو چند برابر می‌کنه\n۷. چکاپ دندون‌پزشکی رو عقب ننداز\n\nاگه لثه‌ت خون میاد، دندونت سوراخ شده یا با همه‌ی اینا بو نمی‌ره، حتماً برو پیش دندون‌پزشک یا پزشک عمومی."
@@ -43,19 +43,19 @@
     "energy": {
       "series": "sayare",
       "fa": {
-        "title": "خستگی",
+        "title": "خستگی همیشگی",
         "keywords": [
-          "خستگی",
-          "انرژی"
+          "انرژی",
+          "خستگی"
         ],
         "site": "",
         "text": "اینم برنامه‌ی انرژی 👇\n\n۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت. یه ساعت قبل خواب گوشی کنار\n۲. صبحونه با پروتئین و فیبر، نه شیرینی\n۳. قهوه فقط تا ظهر، آب کل روز\n۴. هر روز ۱۰ دقیقه بیرون زیر نور روز، با کمی پیاده‌روی\n۵. غذای آهن‌دار: عدس، اسفناج، گوشت قرمز\n۶. خروپف بلند یا قطع شدن نفس توی خواب؟ برو پیش پزشک عمومی\n۷. چند هفته‌ست خسته‌ای؟ آزمایش خون: آهن، تیروئید، B12، ویتامین D، قند\n\nاگه دو هفته‌ست بیشتر روزها دلت گرفته، با پزشکت حرف بزن. تو تنها نیستی."
       },
       "en": {
-        "title": "Tiredness",
+        "title": "Always tired",
         "keywords": [
-          "tired",
-          "energy"
+          "energy",
+          "tired"
         ],
         "site": "",
         "text": "Here's your energy plan 👇\n\n1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed\n2. Breakfast with protein and fibre, not sweets\n3. Coffee only until midday, water all day\n4. 10 minutes outside in daylight every day, with a short walk\n5. Iron-rich food: lentils, spinach, red meat\n6. Loud snoring or pauses in your breathing at night? See your GP\n7. Tired for several weeks? Ask for a blood test: iron, thyroid, B12, vitamin D, sugar\n\nIf you've felt low most days for two weeks, talk to your GP. You're not alone."
