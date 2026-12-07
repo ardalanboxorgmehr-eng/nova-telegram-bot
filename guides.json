@@ -1,222 +1,246 @@
 {
- "series": {
-  "react": {
-   "fa": "ری‌اکت",
-   "en": "REACT"
+  "series": {
+    "react": {
+      "fa": "ری‌اکت",
+      "en": "REACT"
+    },
+    "nila": {
+      "fa": "نیلا",
+      "en": "NILA"
+    },
+    "clay": {
+      "fa": "کِلِی",
+      "en": "CLAY"
+    },
+    "sayare": {
+      "fa": "سیاره",
+      "en": "SAYARE"
+    }
   },
-  "nila": {
-   "fa": "نیلا",
-   "en": "NILA"
-  },
-  "clay": {
-   "fa": "کِلِی",
-   "en": "CLAY"
-  },
-  "sayare": {
-   "fa": "سیاره",
-   "en": "SAYARE"
+  "guides": {
+    "boo": {
+      "series": "sayare",
+      "fa": {
+        "title": "بوی بد دهن",
+        "keywords": [
+          "بو",
+          "بوی دهن",
+          "بوی دهان",
+          "مسواک"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
+        "text": "سلام! اینم برنامه‌ی بوی خوب دهن 👇\n\n۱. صبح و شب دو دقیقه مسواک بزن، با خمیردندون فلورایددار. بعدش فقط تف کن، آب نکش\n۲. هر شب نخ دندون یا مسواک بین‌دندونی\n۳. هر صبح زبونت رو با زبون‌پاک‌کن تمیز کن\n۴. آب زیاد بخور و آدامس بی‌قند بجو تا دهنت خشک نشه\n۵. دندون مصنوعی داری؟ هر شب درش بیار و بشورش\n۶. سیگار بوی دهن رو چند برابر می‌کنه\n۷. چکاپ دندون‌پزشکی رو عقب ننداز\n\nاگه لثه‌ت خون میاد، دندونت سوراخ شده یا با همه‌ی اینا بو نمی‌ره، حتماً برو پیش دندون‌پزشک یا پزشک عمومی."
+      },
+      "en": {
+        "title": "Bad breath",
+        "keywords": [
+          "breath"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
+        "text": "Here's your fresh breath plan 👇\n\n1. Brush for two minutes morning and night with a fluoride toothpaste. Spit afterwards, don't rinse\n2. Floss or use interdental brushes every night\n3. Clean your tongue with a tongue scraper every morning\n4. Drink plenty of water and chew sugar-free gum so your mouth doesn't dry out\n5. Wear dentures? Take them out every night and clean them\n6. Smoking makes breath smell much worse\n7. Don't put off your dental check-up\n\nIf your gums bleed, a tooth has a hole, or the smell stays after all this, see a dentist or your GP."
+      }
+    },
+    "energy": {
+      "series": "sayare",
+      "fa": {
+        "title": "خستگی همیشگی",
+        "keywords": [
+          "انرژی",
+          "خستگی"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
+        "text": "اینم برنامه‌ی انرژی 👇\n\n۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت. یه ساعت قبل خواب گوشی کنار\n۲. صبحونه با پروتئین و فیبر، نه شیرینی\n۳. قهوه فقط تا ظهر، آب کل روز\n۴. هر روز ۱۰ دقیقه بیرون زیر نور روز، با کمی پیاده‌روی\n۵. غذای آهن‌دار: عدس، اسفناج، گوشت قرمز\n۶. خروپف بلند یا قطع شدن نفس توی خواب؟ برو پیش پزشک عمومی\n۷. چند هفته‌ست خسته‌ای؟ آزمایش خون: آهن، تیروئید، B12، ویتامین D، قند\n\nاگه دو هفته‌ست بیشتر روزها دلت گرفته، با پزشکت حرف بزن. تو تنها نیستی."
+      },
+      "en": {
+        "title": "Always tired",
+        "keywords": [
+          "energy",
+          "tired"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
+        "text": "Here's your energy plan 👇\n\n1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed\n2. Breakfast with protein and fibre, not sweets\n3. Coffee only until midday, water all day\n4. 10 minutes outside in daylight every day, with a short walk\n5. Iron-rich food: lentils, spinach, red meat\n6. Loud snoring or pauses in your breathing at night? See your GP\n7. Tired for several weeks? Ask for a blood test: iron, thyroid, B12, vitamin D, sugar\n\nIf you've felt low most days for two weeks, talk to your GP. You're not alone."
+      }
+    },
+    "filler": {
+      "series": "clay",
+      "fa": {
+        "title": "فیلر زیاد",
+        "keywords": [
+          "فیلر"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
+        "text": "اینم برنامه‌ی فیلر درست 👇\n\n۱. هدف «خودت، سرحال‌تر»ه، نه یه آدم دیگه. یه عکس قدیمیت رو برای مقایسه نگه دار\n۲. تزریق‌کننده باید پزشک یا پرستار دارای مجوز تجویز باشه و هیالورونیداز توی کلینیکش داشته باشه\n۳. اسم دقیق فیلر و شماره‌ی سری ساختش رو بپرس و برچسبش رو بگیر\n۴. بار اول کم شروع کن؛ برای لب معمولاً نیم تا یه سی‌سی\n۵. دو هفته صبر کن تا ورم بخوابه، بعد درباره‌ی اضافه کردن تصمیم بگیر\n۶. فیلر ممکنه سال‌ها بمونه؛ قبل از هر تزریق دوباره، معاینه شو\n۷. زیادی شده؟ فیلر هیالورونیک اسید با هیالورونیداز حل می‌شه، پیش یه پزشک باتجربه\n\nدرد شدید، سفید یا کبود شدن پوست، یا هر تغییری توی دیدت بعد از تزریق اورژانسه. همون لحظه به تزریق‌کننده خبر بده یا برو اورژانس."
+      },
+      "en": {
+        "title": "Too much filler",
+        "keywords": [
+          "filler"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
+        "text": "Here's your filler plan 👇\n\n1. The goal is you on a good day, not someone else. Keep an old photo to compare\n2. Your injector should be a prescribing doctor or nurse with hyaluronidase in the clinic\n3. Ask for the exact filler name and batch number, and keep the sticker\n4. Start small the first time; for lips usually half to one ml\n5. Wait two weeks for the swelling to settle before deciding on more\n6. Filler can last years; get checked before every top-up\n7. Too much? Hyaluronic acid filler can be dissolved with hyaluronidase by an experienced clinician\n\nSevere pain, skin going white or dusky, or any change in your vision after filler is an emergency. Tell your injector straight away or go to A&E."
+      }
+    },
+    "blackheads": {
+      "series": "nila",
+      "fa": {
+        "title": "سرسیاه",
+        "keywords": [
+          "سرسیاه",
+          "سر سیاه"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
+        "text": "اینم برنامه‌ی سرسیاه 👇\n\n۱. فشار نده و نوار بینی نزن؛ رد قرمز و قهوه‌ای می‌ذاره\n۲. شب‌ها شوینده‌ی سالیسیلیک اسید ۲ درصد، یه دقیقه روی پوست بمونه بعد بشور\n۳. بعدش رتینول به اندازه‌ی یه نخود، اولش هفته‌ای ۲ تا ۳ شب\n۴. یه مرطوب‌کننده‌ی سبک و غیرمنفذبند\n۵. صبح‌ها ضدآفتاب SPF ۳۰ یا بیشتر، حتی وقتی هوا ابریه\n۶. ۸ تا ۱۲ هفته صبر کن؛ پوست تقریباً ماهی یه بار نو می‌شه\n۷. زودتر می‌خوای؟ Hydrafacial یا لایه‌برداری کمک می‌کنه، ولی روتین خونه رو ول نکن\n\nباردار هستی، قصدش رو داری یا شیر می‌دی؟ رتینول رو کنار بذار. با ۳ ماه روتین درست بهتر نشدی؟ وقت معاینه و درمان نسخه‌ایه."
+      },
+      "en": {
+        "title": "Blackheads",
+        "keywords": [
+          "blackheads",
+          "blackhead"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
+        "text": "Here's your blackheads plan 👇\n\n1. Don't squeeze and skip nose strips; they leave red and brown marks\n2. At night, a 2% salicylic acid cleanser, left on for a minute before rinsing\n3. Then a pea-sized amount of retinol, 2 to 3 nights a week to start\n4. A light, non-comedogenic moisturiser\n5. In the morning, SPF 30 or higher, even when it's cloudy\n6. Give it 8 to 12 weeks; skin renews about once a month\n7. Want faster results? A Hydrafacial or a peel helps, but keep the home routine\n\nPregnant, trying or breastfeeding? Leave retinol out. Not better after 3 months of a good routine? Time for an assessment and prescription options."
+      }
+    },
+    "scars": {
+      "series": "react",
+      "fa": {
+        "title": "جای جوش",
+        "keywords": [
+          "اسکار",
+          "جای جوش"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
+        "text": "اینم برنامه‌ی جای جوش 👇\n\n۱. تا جوش فعال داری، اول اون درمان بشه؛ وگرنه جای جدید درست می‌شه\n۲. رد قرمز یا قهوه‌ای صاف، جای جوش نیست؛ با ضدآفتاب و زمان کم‌رنگ می‌شه\n۳. آیس‌پیک، یعنی سوراخ ریز و عمیق: TCA CROSS یا پانچ\n۴. باکس‌کار، یعنی گودی با لبه‌ی تیز: لیزر فرکشنال CO2\n۵. رولینگ، یعنی موج‌دار و کشیده از زیر: سابسیژن\n۶. پوست ما ایرانی‌ها زودتر لک می‌گیره؛ قبل از لیزر آماده‌سازی، بعدش ضدآفتاب هر روز\n۷. معمولاً ۳ تا ۶ جلسه با فاصله‌ی حدود یه ماه؛ نتیجه‌ی اصلی چند ماه بعد معلوم می‌شه\n\nجای جوش پاک نمی‌شه، صاف‌تر می‌شه. جای جوش برجسته درمانش فرق داره و باید معاینه بشه."
+      },
+      "en": {
+        "title": "Acne scars",
+        "keywords": [
+          "scar",
+          "scars"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
+        "text": "Here's your acne scars plan 👇\n\n1. While you still have active acne, treat that first, or new scars form\n2. Flat red or brown marks are not scars; sunscreen and time fade them\n3. Ice pick, small deep holes: TCA CROSS or punch\n4. Boxcar, dips with sharp edges: fractional CO2 laser\n5. Rolling, wavy and tethered from below: subcision\n6. Olive and darker skin marks more easily; prepare the skin before laser, sunscreen every day after\n7. Usually 3 to 6 sessions about a month apart; the main result shows months later\n\nScars don't vanish, they get smoother. Raised scars are treated differently and need an assessment."
+      }
+    },
+    "puffyeyes": {
+      "series": "nila",
+      "fa": {
+        "title": "پف زیر چشم",
+        "keywords": [
+          "زیر چشم",
+          "زیرچشم",
+          "پف زیر چشم",
+          "پف چشم"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/puffy-eyes-guide-fa",
+        "text": "اینم برنامه‌ی پف زیر چشم 👇\n\n۱. اول ببین مال تو کدومه: اگه تا ظهر رفت، آبه. اگه کل روز همون‌جاست و عوض نمی‌شه، کیسه‌ی چربیه\n۲. آبه؟ شب سرتو یه کم بالاتر بذار، شبا نمک و الکل کمتر، خوب بخواب\n۳. صبح ۵ دقیقه یه چیز سرد بذار رو چشمات، بعد پاشو و راه برو\n۴. کرم دور چشم کافئین‌دار: چند ساعت سفت می‌کنه، ولی موقتیه\n۵. کرم دور چشم رتینول‌دار، هفته‌ای ۲ تا ۳ شب: پوست نازک زیر چشم کم‌کم ضخیم‌تر می‌شه\n۶. هر روز ضدآفتاب، حتی وقتی هوا ابریه\n۷. Polynucleotide (اسپرم ماهی سالمون): معمولاً ۳ جلسه با چند هفته فاصله، پوست زیر چشم رو ضخیم‌تر می‌کنه؛ چند روز برجستگی ریز و شاید کبودی\n\nکیسه‌ی چربی فقط با جراحی پلک از بین می‌ره. بارداری و شیردهی: رتینول به هیچ وجه. اگه پف نرفت، یا هر دو چشم یهو ورم کرد، حتماً برو پیش پزشک عمومی."
+      },
+      "en": {
+        "title": "Puffy eyes",
+        "keywords": [
+          "puffy eyes",
+          "eye bags",
+          "puffy"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/puffy-eyes-guide-fa",
+        "text": "Here's your puffy eyes plan 👇\n\n1. Work out which one you have: gone by midday means fluid. There all day and never changing means a fat bag\n2. Fluid? Sleep with your head a little higher, less salt and alcohol at night, sleep well\n3. In the morning, something cold on your eyes for 5 minutes, then get up and walk around\n4. A caffeine eye cream tightens for a few hours, but it's temporary\n5. A retinol eye cream, 2 to 3 nights a week, slowly thickens the thin skin under the eye\n6. Sunscreen every day, even when it's cloudy\n7. Polynucleotides (salmon DNA): usually 3 sessions a few weeks apart, thicken the skin under the eye; small bumps and maybe a bruise for a few days\n\nA fat bag only goes with eyelid surgery. Pregnant or breastfeeding: no retinol at all. If the puffiness doesn't go, or both eyes suddenly swell, see your GP."
+      }
+    },
+    "darkcircles": {
+      "series": "nila",
+      "fa": {
+        "title": "سیاهی دور چشم",
+        "keywords": [
+          "سیاهی",
+          "سیاهی دور چشم",
+          "سیاهی زیر چشم",
+          "گودی زیر چشم"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/dark-circles-guide-fa",
+        "text": "اینم برنامه‌ی سیاهی دور چشم 👇\n\n۱. اول ببین مال تو کدومه: پوست زیر چشمو آروم بکش. رنگش موند، رنگدانه‌ست. کم‌رنگ‌تر یا آبی‌تر شد، رگه. صورتتو رو به نور بگیر؛ اگه سیاهی رفت، سایه‌ست\n۲. رنگدانه: هر روز ضدآفتاب، صبحا سرم Vitamin C، شبا کرم azelaic acid، و چشماتو نمال\n۳. پوست نازک و رگ: کرم دور چشم رتینول‌دار، هفته‌ای ۲ تا ۳ شب، ۸ تا ۱۲ هفته وقت بده\n۴. Polynucleotide (اسپرم ماهی سالمون): معمولاً ۳ جلسه با ۲ تا ۳ هفته فاصله، پوست نازکو ضخیم‌تر می‌کنه؛ چند روز برجستگی و شاید هم کبودی\n۵. گودی با کرم پر نمی‌شه؛ باید حضوری معاینه بشه\n\nبارداری و شیردهی: رتینول به هیچ وجه. سیاهی‌ای که یهو اومده، با خستگی‌ای که نمی‌ره؟ حتماً برو پیش پزشک عمومی."
+      },
+      "en": {
+        "title": "Dark circles",
+        "keywords": [
+          "dark circles",
+          "under eye",
+          "dark under eyes"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/dark-circles-guide-fa",
+        "text": "Here's your dark circles plan 👇\n\n1. Work out which one you have: gently stretch the skin under your eye. Colour stays, it's pigment. Lighter or bluer, it's vessels. Face the light; if it goes, it's shadow\n2. Pigment: sunscreen every day, vitamin C serum in the morning, azelaic acid at night, and don't rub your eyes\n3. Thin skin and vessels: a retinol eye cream 2 to 3 nights a week, give it 8 to 12 weeks\n4. Polynucleotides (salmon DNA): usually 3 sessions 2 to 3 weeks apart, thicken thin skin; small bumps and maybe a bruise for a few days\n5. A hollow won't fill with cream; it needs to be examined in person\n\nPregnant or breastfeeding: no retinol at all. Dark circles that came on suddenly with tiredness that won't go? See your GP."
+      }
+    },
+    "volume": {
+      "series": "nila",
+      "fa": {
+        "title": "صاف شدن گونه",
+        "keywords": [
+          "حجم",
+          "گونه",
+          "صاف شدن گونه",
+          "حجم گونه"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/cheek-volume-loss-guide-fa",
+        "text": "اینم برنامه‌ی گونه‌هایی که صاف شدن 👇\n\n۱. مشکل زیر پوسته: هر سال حدود ۱٪ کلاژن کمتر، چربی گونه کوچیک‌تر و پایین‌تر، استخونم کم‌کم تحلیل می‌ره\n۲. رتینول، هفته‌ای ۲ تا ۳ شب، و هر روز ضدآفتاب: پوستو سفت‌تر نگه می‌داره، ولی هیچ کرمی حجم رفته رو برنمی‌گردونه\n۳. فیلر hyaluronic acid: همون روز حجم، معمولاً ۱۲ تا ۱۸ ماه، و اگه لازم بشه حل می‌شه\n۴. Sculptra: کلاژن‌سازی آروم‌آروم، دو سه جلسه با ۶ هفته فاصله، تا ۲ سال می‌مونه؛ ماساژ ۵-۵-۵ مهمه\n۵. چند روز ورم و کبودی عادیه\n\nبارداری و شیردهی: رتینول و تزریق به هیچ وجه. بعد از فیلر اگه پوست سفید یا خاکستری شد، درد شدید داشتی یا دیدت تار شد، فوراً تماس بگیر."
+      },
+      "en": {
+        "title": "Lost cheek volume",
+        "keywords": [
+          "cheek volume",
+          "flat cheeks",
+          "volume"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/cheek-volume-loss-guide-fa",
+        "text": "Here's your cheek volume plan 👇\n\n1. The problem is under the skin: about 1% less collagen a year, cheek fat shrinks and drops, bone slowly thins\n2. Retinol 2 to 3 nights a week and daily sunscreen keep skin firmer, but no cream brings lost volume back\n3. Hyaluronic acid filler: volume the same day, usually 12 to 18 months, and it can be dissolved\n4. Sculptra: slow collagen building, 2 to 3 sessions 6 weeks apart, lasts up to 2 years; the 5-5-5 massage matters\n5. A few days of swelling and bruising is normal\n\nPregnant or breastfeeding: no retinol and no injections. After filler, if the skin turns white or grey, the pain is severe or your vision blurs, call straight away."
+      }
+    },
+    "neck": {
+      "series": "nila",
+      "fa": {
+        "title": "پوست کاغذی گردن و دست",
+        "keywords": [
+          "گردن",
+          "پوست گردن",
+          "چروک گردن",
+          "پوست دست"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/crepey-neck-guide-fa",
+        "text": "اینم برنامه‌ی پوست نازک گردن و دست 👇\n\n۱. چروکای ریز یعنی پوست نازک شده: کلاژن و الاستین کمتر. بزرگ‌ترین دلیلش آفتابه\n۲. صبحا ضدآفتاب رو گردن، سینه و پشت دستا، اگه در معرض آفتابه، نه فقط صورت\n۳. شبا مرطوب‌کننده با hyaluronic acid و ceramide\n۴. رتینول رو گردن، اولش هفته‌ای ۲ شب\n۵. هفته‌ای ۱ تا ۲ بار لوسیون lactic acid، سه ماه وقت بده\n۶. Radiesse رقیق‌شده: معمولاً ۲ جلسه با ۴ تا ۶ هفته فاصله، حدود ۱ سال یا بیشتر می‌مونه؛ چند روز ورم، قرمزی و شاید کبودی\n\nبارداری و شیردهی: رتینول به هیچ وجه، تزریق نکن. خالی که شکل یا رنگش عوض می‌شه رو حتماً نشون پزشک بده."
+      },
+      "en": {
+        "title": "Crepey neck and hands",
+        "keywords": [
+          "crepey",
+          "neck",
+          "crepey skin"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/crepey-neck-guide-fa",
+        "text": "Here's your crepey skin plan 👇\n\n1. Fine crepey lines mean the skin has thinned: less collagen and elastin. The biggest cause is sun\n2. Morning sunscreen on neck, chest and backs of hands if they see the sun, not just the face\n3. At night, a moisturiser with hyaluronic acid and ceramides\n4. Retinol on the neck, 2 nights a week to start\n5. A lactic acid lotion once or twice a week; give it three months\n6. Diluted Radiesse: usually 2 sessions 4 to 6 weeks apart, lasts about a year or more; a few days of swelling, redness, maybe bruising\n\nPregnant or breastfeeding: no retinol, no injections. Any mole that changes shape or colour, show a doctor."
+      }
+    },
+    "booster": {
+      "series": "react",
+      "fa": {
+        "title": "اسکین بوستر",
+        "keywords": [
+          "بوستر",
+          "اسکین بوستر",
+          "پروفایلو",
+          "جوانسازی"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/skin-boosters-guide-fa",
+        "text": "اینم برنامه‌ی اسکین بوستر 👇\n\n۱. اسکین بوستر کیفیت پوستو درست می‌کنه، نه شکل صورتو: آبرسانی، شفافیت، یه کم سفتی\n۲. صورتت افتاده؟ اسکین بوستر لیفتش نمی‌کنه؛ باید حجم از دست رفته جبران بشه، با فیلر یا Sculptra، بعد از معاینه\n۳. پف زیر چشم داری؟ اول باید علتش معلوم بشه؛ هیچ بوستری پفو نمی‌بره\n۴. گرون‌تر یعنی بهتر نیست؛ هر محصول برای یه کار ساخته شده\n۵. بخواه جعبه رو جلوی خودت باز کنن؛ هولوگرام، شماره‌ی سری و تاریخ انقضا رو ببین. جعبه مال خودته\n۶. معمولاً ۲ تا ۳ جلسه؛ نتیجه ۲ تا ۳ هفته بعد از جلسه‌ی آخر معلوم می‌شه\n۷. کنارش هر روز ضدآفتاب، شبا رتینول، تا نتیجه بیشتر بمونه\n\nتو بارداری و شیردهی هیچ تزریقی نه. اگه بعد از تزریق پوست سفید یا کبود شد یا درد شدید داشتی، همون لحظه خبر بده."
+      },
+      "en": {
+        "title": "Skin boosters",
+        "keywords": [
+          "booster",
+          "skin booster",
+          "profhilo"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/skin-boosters-guide-fa",
+        "text": "Here's your skin booster plan 👇\n\n1. Skin boosters improve skin quality, not face shape: hydration, glow, a little firmness\n2. Sagging face? A booster won't lift it; lost volume needs replacing with filler or Sculptra, after an assessment\n3. Under-eye bags? Find the cause first; no booster removes them\n4. More expensive doesn't mean better; each product is made for a different job\n5. Ask for the box to be opened in front of you; check the hologram, batch number and expiry. The box is yours\n6. Usually 2 to 3 sessions; results show 2 to 3 weeks after the last one\n7. Daily sunscreen and retinol at night help the result last\n\nNo injections in pregnancy or breastfeeding. If the skin turns white or dusky, or pain gets severe after an injection, get in touch straight away."
+      }
+    }
   }
- },
- "guides": {
-  "boo": {
-   "series": "sayare",
-   "fa": {
-    "title": "بوی بد دهن",
-    "keywords": [
-     "بو",
-     "بوی دهن",
-     "بوی دهان",
-     "مسواک"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
-    "text": "سلام! اینم برنامه‌ی بوی خوب دهن 👇\n\n۱. صبح و شب دو دقیقه مسواک بزن، با خمیردندون فلورایددار. بعدش فقط تف کن، آب نکش\n۲. هر شب نخ دندون یا مسواک بین‌دندونی\n۳. هر صبح زبونت رو با زبون‌پاک‌کن تمیز کن\n۴. آب زیاد بخور و آدامس بی‌قند بجو تا دهنت خشک نشه\n۵. دندون مصنوعی داری؟ هر شب درش بیار و بشورش\n۶. سیگار بوی دهن رو چند برابر می‌کنه\n۷. چکاپ دندون‌پزشکی رو عقب ننداز\n\nاگه لثه‌ت خون میاد، دندونت سوراخ شده یا با همه‌ی اینا بو نمی‌ره، حتماً برو پیش دندون‌پزشک یا پزشک عمومی."
-   },
-   "en": {
-    "title": "Bad breath",
-    "keywords": [
-     "breath"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/bad-breath-halitosis-guide-fa",
-    "text": "Here's your fresh breath plan 👇\n\n1. Brush for two minutes morning and night with a fluoride toothpaste. Spit afterwards, don't rinse\n2. Floss or use interdental brushes every night\n3. Clean your tongue with a tongue scraper every morning\n4. Drink plenty of water and chew sugar-free gum so your mouth doesn't dry out\n5. Wear dentures? Take them out every night and clean them\n6. Smoking makes breath smell much worse\n7. Don't put off your dental check-up\n\nIf your gums bleed, a tooth has a hole, or the smell stays after all this, see a dentist or your GP."
-   }
-  },
-  "energy": {
-   "series": "sayare",
-   "fa": {
-    "title": "خستگی همیشگی",
-    "keywords": [
-     "انرژی",
-     "خستگی"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
-    "text": "اینم برنامه‌ی انرژی 👇\n\n۱. هر شب سر یه ساعت بخواب، ۷ تا ۹ ساعت. یه ساعت قبل خواب گوشی کنار\n۲. صبحونه با پروتئین و فیبر، نه شیرینی\n۳. قهوه فقط تا ظهر، آب کل روز\n۴. هر روز ۱۰ دقیقه بیرون زیر نور روز، با کمی پیاده‌روی\n۵. غذای آهن‌دار: عدس، اسفناج، گوشت قرمز\n۶. خروپف بلند یا قطع شدن نفس توی خواب؟ برو پیش پزشک عمومی\n۷. چند هفته‌ست خسته‌ای؟ آزمایش خون: آهن، تیروئید، B12، ویتامین D، قند\n\nاگه دو هفته‌ست بیشتر روزها دلت گرفته، با پزشکت حرف بزن. تو تنها نیستی."
-   },
-   "en": {
-    "title": "Always tired",
-    "keywords": [
-     "energy",
-     "tired"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/chronic-tiredness-guide-fa",
-    "text": "Here's your energy plan 👇\n\n1. Go to sleep at the same time every night, 7 to 9 hours. Phone away an hour before bed\n2. Breakfast with protein and fibre, not sweets\n3. Coffee only until midday, water all day\n4. 10 minutes outside in daylight every day, with a short walk\n5. Iron-rich food: lentils, spinach, red meat\n6. Loud snoring or pauses in your breathing at night? See your GP\n7. Tired for several weeks? Ask for a blood test: iron, thyroid, B12, vitamin D, sugar\n\nIf you've felt low most days for two weeks, talk to your GP. You're not alone."
-   }
-  },
-  "filler": {
-   "series": "clay",
-   "fa": {
-    "title": "فیلر زیاد",
-    "keywords": [
-     "فیلر"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
-    "text": "اینم برنامه‌ی فیلر درست 👇\n\n۱. هدف «خودت، سرحال‌تر»ه، نه یه آدم دیگه. یه عکس قدیمیت رو برای مقایسه نگه دار\n۲. تزریق‌کننده باید پزشک یا پرستار دارای مجوز تجویز باشه و هیالورونیداز توی کلینیکش داشته باشه\n۳. اسم دقیق فیلر و شماره‌ی سری ساختش رو بپرس و برچسبش رو بگیر\n۴. بار اول کم شروع کن؛ برای لب معمولاً نیم تا یه سی‌سی\n۵. دو هفته صبر کن تا ورم بخوابه، بعد درباره‌ی اضافه کردن تصمیم بگیر\n۶. فیلر ممکنه سال‌ها بمونه؛ قبل از هر تزریق دوباره، معاینه شو\n۷. زیادی شده؟ فیلر هیالورونیک اسید با هیالورونیداز حل می‌شه، پیش یه پزشک باتجربه\n\nدرد شدید، سفید یا کبود شدن پوست، یا هر تغییری توی دیدت بعد از تزریق اورژانسه. همون لحظه به تزریق‌کننده خبر بده یا برو اورژانس."
-   },
-   "en": {
-    "title": "Too much filler",
-    "keywords": [
-     "filler"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/overfilled-face-filler-guide-fa",
-    "text": "Here's your filler plan 👇\n\n1. The goal is you on a good day, not someone else. Keep an old photo to compare\n2. Your injector should be a prescribing doctor or nurse with hyaluronidase in the clinic\n3. Ask for the exact filler name and batch number, and keep the sticker\n4. Start small the first time; for lips usually half to one ml\n5. Wait two weeks for the swelling to settle before deciding on more\n6. Filler can last years; get checked before every top-up\n7. Too much? Hyaluronic acid filler can be dissolved with hyaluronidase by an experienced clinician\n\nSevere pain, skin going white or dusky, or any change in your vision after filler is an emergency. Tell your injector straight away or go to A&E."
-   }
-  },
-  "blackheads": {
-   "series": "nila",
-   "fa": {
-    "title": "سرسیاه",
-    "keywords": [
-     "سرسیاه",
-     "سر سیاه"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
-    "text": "اینم برنامه‌ی سرسیاه 👇\n\n۱. فشار نده و نوار بینی نزن؛ رد قرمز و قهوه‌ای می‌ذاره\n۲. شب‌ها شوینده‌ی سالیسیلیک اسید ۲ درصد، یه دقیقه روی پوست بمونه بعد بشور\n۳. بعدش رتینول به اندازه‌ی یه نخود، اولش هفته‌ای ۲ تا ۳ شب\n۴. یه مرطوب‌کننده‌ی سبک و غیرمنفذبند\n۵. صبح‌ها ضدآفتاب SPF ۳۰ یا بیشتر، حتی وقتی هوا ابریه\n۶. ۸ تا ۱۲ هفته صبر کن؛ پوست تقریباً ماهی یه بار نو می‌شه\n۷. زودتر می‌خوای؟ Hydrafacial یا لایه‌برداری کمک می‌کنه، ولی روتین خونه رو ول نکن\n\nباردار هستی، قصدش رو داری یا شیر می‌دی؟ رتینول رو کنار بذار. با ۳ ماه روتین درست بهتر نشدی؟ وقت معاینه و درمان نسخه‌ایه."
-   },
-   "en": {
-    "title": "Blackheads",
-    "keywords": [
-     "blackheads",
-     "blackhead"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/blackheads-guide-fa",
-    "text": "Here's your blackheads plan 👇\n\n1. Don't squeeze and skip nose strips; they leave red and brown marks\n2. At night, a 2% salicylic acid cleanser, left on for a minute before rinsing\n3. Then a pea-sized amount of retinol, 2 to 3 nights a week to start\n4. A light, non-comedogenic moisturiser\n5. In the morning, SPF 30 or higher, even when it's cloudy\n6. Give it 8 to 12 weeks; skin renews about once a month\n7. Want faster results? A Hydrafacial or a peel helps, but keep the home routine\n\nPregnant, trying or breastfeeding? Leave retinol out. Not better after 3 months of a good routine? Time for an assessment and prescription options."
-   }
-  },
-  "scars": {
-   "series": "react",
-   "fa": {
-    "title": "جای جوش",
-    "keywords": [
-     "اسکار",
-     "جای جوش"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
-    "text": "اینم برنامه‌ی جای جوش 👇\n\n۱. تا جوش فعال داری، اول اون درمان بشه؛ وگرنه جای جدید درست می‌شه\n۲. رد قرمز یا قهوه‌ای صاف، جای جوش نیست؛ با ضدآفتاب و زمان کم‌رنگ می‌شه\n۳. آیس‌پیک، یعنی سوراخ ریز و عمیق: TCA CROSS یا پانچ\n۴. باکس‌کار، یعنی گودی با لبه‌ی تیز: لیزر فرکشنال CO2\n۵. رولینگ، یعنی موج‌دار و کشیده از زیر: سابسیژن\n۶. پوست ما ایرانی‌ها زودتر لک می‌گیره؛ قبل از لیزر آماده‌سازی، بعدش ضدآفتاب هر روز\n۷. معمولاً ۳ تا ۶ جلسه با فاصله‌ی حدود یه ماه؛ نتیجه‌ی اصلی چند ماه بعد معلوم می‌شه\n\nجای جوش پاک نمی‌شه، صاف‌تر می‌شه. جای جوش برجسته درمانش فرق داره و باید معاینه بشه."
-   },
-   "en": {
-    "title": "Acne scars",
-    "keywords": [
-     "scar",
-     "scars"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/acne-scars-guide-fa",
-    "text": "Here's your acne scars plan 👇\n\n1. While you still have active acne, treat that first, or new scars form\n2. Flat red or brown marks are not scars; sunscreen and time fade them\n3. Ice pick, small deep holes: TCA CROSS or punch\n4. Boxcar, dips with sharp edges: fractional CO2 laser\n5. Rolling, wavy and tethered from below: subcision\n6. Olive and darker skin marks more easily; prepare the skin before laser, sunscreen every day after\n7. Usually 3 to 6 sessions about a month apart; the main result shows months later\n\nScars don't vanish, they get smoother. Raised scars are treated differently and need an assessment."
-   }
-  },
-  "puffyeyes": {
-   "series": "nila",
-   "fa": {
-    "title": "پف زیر چشم",
-    "keywords": [
-     "زیر چشم",
-     "زیرچشم",
-     "پف زیر چشم",
-     "پف چشم"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/puffy-eyes-guide-fa",
-    "text": "اینم برنامه‌ی پف زیر چشم 👇\n\n۱. اول ببین مال تو کدومه: اگه تا ظهر رفت، آبه. اگه کل روز همون‌جاست و عوض نمی‌شه، کیسه‌ی چربیه\n۲. آبه؟ شب سرتو یه کم بالاتر بذار، شبا نمک و الکل کمتر، خوب بخواب\n۳. صبح ۵ دقیقه یه چیز سرد بذار رو چشمات، بعد پاشو و راه برو\n۴. کرم دور چشم کافئین‌دار: چند ساعت سفت می‌کنه، ولی موقتیه\n۵. کرم دور چشم رتینول‌دار، هفته‌ای ۲ تا ۳ شب: پوست نازک زیر چشم کم‌کم ضخیم‌تر می‌شه\n۶. هر روز ضدآفتاب، حتی وقتی هوا ابریه\n۷. Polynucleotide (اسپرم ماهی سالمون): معمولاً ۳ جلسه با چند هفته فاصله، پوست زیر چشم رو ضخیم‌تر می‌کنه؛ چند روز برجستگی ریز و شاید کبودی\n\nکیسه‌ی چربی فقط با جراحی پلک از بین می‌ره. بارداری و شیردهی: رتینول به هیچ وجه. اگه پف نرفت، یا هر دو چشم یهو ورم کرد، حتماً برو پیش پزشک عمومی."
-   },
-   "en": {
-    "title": "Puffy eyes",
-    "keywords": [
-     "puffy eyes",
-     "eye bags",
-     "puffy"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/puffy-eyes-guide-fa",
-    "text": "Here's your puffy eyes plan 👇\n\n1. Work out which one you have: gone by midday means fluid. There all day and never changing means a fat bag\n2. Fluid? Sleep with your head a little higher, less salt and alcohol at night, sleep well\n3. In the morning, something cold on your eyes for 5 minutes, then get up and walk around\n4. A caffeine eye cream tightens for a few hours, but it's temporary\n5. A retinol eye cream, 2 to 3 nights a week, slowly thickens the thin skin under the eye\n6. Sunscreen every day, even when it's cloudy\n7. Polynucleotides (salmon DNA): usually 3 sessions a few weeks apart, thicken the skin under the eye; small bumps and maybe a bruise for a few days\n\nA fat bag only goes with eyelid surgery. Pregnant or breastfeeding: no retinol at all. If the puffiness doesn't go, or both eyes suddenly swell, see your GP."
-   }
-  },
-  "darkcircles": {
-   "series": "nila",
-   "fa": {
-    "title": "سیاهی دور چشم",
-    "keywords": [
-     "سیاهی",
-     "سیاهی دور چشم",
-     "سیاهی زیر چشم",
-     "گودی زیر چشم"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/dark-circles-guide-fa",
-    "text": "اینم برنامه‌ی سیاهی دور چشم 👇\n\n۱. اول ببین مال تو کدومه: پوست زیر چشمو آروم بکش. رنگش موند، رنگدانه‌ست. کم‌رنگ‌تر یا آبی‌تر شد، رگه. صورتتو رو به نور بگیر؛ اگه سیاهی رفت، سایه‌ست\n۲. رنگدانه: هر روز ضدآفتاب، صبحا سرم Vitamin C، شبا کرم azelaic acid، و چشماتو نمال\n۳. پوست نازک و رگ: کرم دور چشم رتینول‌دار، هفته‌ای ۲ تا ۳ شب، ۸ تا ۱۲ هفته وقت بده\n۴. Polynucleotide (اسپرم ماهی سالمون): معمولاً ۳ جلسه با ۲ تا ۳ هفته فاصله، پوست نازکو ضخیم‌تر می‌کنه؛ چند روز برجستگی و شاید هم کبودی\n۵. گودی با کرم پر نمی‌شه؛ باید حضوری معاینه بشه\n\nبارداری و شیردهی: رتینول به هیچ وجه. سیاهی‌ای که یهو اومده، با خستگی‌ای که نمی‌ره؟ حتماً برو پیش پزشک عمومی."
-   },
-   "en": {
-    "title": "Dark circles",
-    "keywords": [
-     "dark circles",
-     "under eye",
-     "dark under eyes"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/dark-circles-guide-fa",
-    "text": "Here's your dark circles plan 👇\n\n1. Work out which one you have: gently stretch the skin under your eye. Colour stays, it's pigment. Lighter or bluer, it's vessels. Face the light; if it goes, it's shadow\n2. Pigment: sunscreen every day, vitamin C serum in the morning, azelaic acid at night, and don't rub your eyes\n3. Thin skin and vessels: a retinol eye cream 2 to 3 nights a week, give it 8 to 12 weeks\n4. Polynucleotides (salmon DNA): usually 3 sessions 2 to 3 weeks apart, thicken thin skin; small bumps and maybe a bruise for a few days\n5. A hollow won't fill with cream; it needs to be examined in person\n\nPregnant or breastfeeding: no retinol at all. Dark circles that came on suddenly with tiredness that won't go? See your GP."
-   }
-  },
-  "volume": {
-   "series": "nila",
-   "fa": {
-    "title": "صاف شدن گونه",
-    "keywords": [
-     "حجم",
-     "گونه",
-     "صاف شدن گونه",
-     "حجم گونه"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/cheek-volume-loss-guide-fa",
-    "text": "اینم برنامه‌ی گونه‌هایی که صاف شدن 👇\n\n۱. مشکل زیر پوسته: هر سال حدود ۱٪ کلاژن کمتر، چربی گونه کوچیک‌تر و پایین‌تر، استخونم کم‌کم تحلیل می‌ره\n۲. رتینول، هفته‌ای ۲ تا ۳ شب، و هر روز ضدآفتاب: پوستو سفت‌تر نگه می‌داره، ولی هیچ کرمی حجم رفته رو برنمی‌گردونه\n۳. فیلر hyaluronic acid: همون روز حجم، معمولاً ۱۲ تا ۱۸ ماه، و اگه لازم بشه حل می‌شه\n۴. Sculptra: کلاژن‌سازی آروم‌آروم، دو سه جلسه با ۶ هفته فاصله، تا ۲ سال می‌مونه؛ ماساژ ۵-۵-۵ مهمه\n۵. چند روز ورم و کبودی عادیه\n\nبارداری و شیردهی: رتینول و تزریق به هیچ وجه. بعد از فیلر اگه پوست سفید یا خاکستری شد، درد شدید داشتی یا دیدت تار شد، فوراً تماس بگیر."
-   },
-   "en": {
-    "title": "Lost cheek volume",
-    "keywords": [
-     "cheek volume",
-     "flat cheeks",
-     "volume"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/cheek-volume-loss-guide-fa",
-    "text": "Here's your cheek volume plan 👇\n\n1. The problem is under the skin: about 1% less collagen a year, cheek fat shrinks and drops, bone slowly thins\n2. Retinol 2 to 3 nights a week and daily sunscreen keep skin firmer, but no cream brings lost volume back\n3. Hyaluronic acid filler: volume the same day, usually 12 to 18 months, and it can be dissolved\n4. Sculptra: slow collagen building, 2 to 3 sessions 6 weeks apart, lasts up to 2 years; the 5-5-5 massage matters\n5. A few days of swelling and bruising is normal\n\nPregnant or breastfeeding: no retinol and no injections. After filler, if the skin turns white or grey, the pain is severe or your vision blurs, call straight away."
-   }
-  },
-  "neck": {
-   "series": "nila",
-   "fa": {
-    "title": "پوست کاغذی گردن و دست",
-    "keywords": [
-     "گردن",
-     "پوست گردن",
-     "چروک گردن",
-     "پوست دست"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/crepey-neck-guide-fa",
-    "text": "اینم برنامه‌ی پوست نازک گردن و دست 👇\n\n۱. چروکای ریز یعنی پوست نازک شده: کلاژن و الاستین کمتر. بزرگ‌ترین دلیلش آفتابه\n۲. صبحا ضدآفتاب رو گردن، سینه و پشت دستا، اگه در معرض آفتابه، نه فقط صورت\n۳. شبا مرطوب‌کننده با hyaluronic acid و ceramide\n۴. رتینول رو گردن، اولش هفته‌ای ۲ شب\n۵. هفته‌ای ۱ تا ۲ بار لوسیون lactic acid، سه ماه وقت بده\n۶. Radiesse رقیق‌شده: معمولاً ۲ جلسه با ۴ تا ۶ هفته فاصله، حدود ۱ سال یا بیشتر می‌مونه؛ چند روز ورم، قرمزی و شاید کبودی\n\nبارداری و شیردهی: رتینول به هیچ وجه، تزریق نکن. خالی که شکل یا رنگش عوض می‌شه رو حتماً نشون پزشک بده."
-   },
-   "en": {
-    "title": "Crepey neck and hands",
-    "keywords": [
-     "crepey",
-     "neck",
-     "crepey skin"
-    ],
-    "site": "https://www.novabeautyclinic.com/post/crepey-neck-guide-fa",
-    "text": "Here's your crepey skin plan 👇\n\n1. Fine crepey lines mean the skin has thinned: less collagen and elastin. The biggest cause is sun\n2. Morning sunscreen on neck, chest and backs of hands if they see the sun, not just the face\n3. At night, a moisturiser with hyaluronic acid and ceramides\n4. Retinol on the neck, 2 nights a week to start\n5. A lactic acid lotion once or twice a week; give it three months\n6. Diluted Radiesse: usually 2 sessions 4 to 6 weeks apart, lasts about a year or more; a few days of swelling, redness, maybe bruising\n\nPregnant or breastfeeding: no retinol, no injections. Any mole that changes shape or colour, show a doctor."
-   }
-  }
- }
 }
