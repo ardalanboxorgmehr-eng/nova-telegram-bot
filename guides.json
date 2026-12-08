@@ -15,6 +15,10 @@
     "sayare": {
       "fa": "سیاره",
       "en": "SAYARE"
+    },
+    "zoom": {
+      "fa": "زوم",
+      "en": "ZOOM"
     }
   },
   "guides": {
@@ -240,6 +244,30 @@
         ],
         "site": "https://www.novabeautyclinic.com/post/skin-boosters-guide-fa",
         "text": "Here's your skin booster plan 👇\n\n1. Skin boosters improve skin quality, not face shape: hydration, glow, a little firmness\n2. Sagging face? A booster won't lift it; lost volume needs replacing with filler or Sculptra, after an assessment\n3. Under-eye bags? Find the cause first; no booster removes them\n4. More expensive doesn't mean better; each product is made for a different job\n5. Ask for the box to be opened in front of you; check the hologram, batch number and expiry. The box is yours\n6. Usually 2 to 3 sessions; results show 2 to 3 weeks after the last one\n7. Daily sunscreen and retinol at night help the result last\n\nNo injections in pregnancy or breastfeeding. If the skin turns white or dusky, or pain gets severe after an injection, get in touch straight away."
+      }
+    },
+    "hair": {
+      "series": "zoom",
+      "fa": {
+        "title": "ریزش مو",
+        "keywords": [
+          "مو",
+          "ریزش مو",
+          "ریزش",
+          "موهام",
+          "موی ریخته"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/hair-loss-guide-fa",
+        "text": "اینم برنامه‌ی ریزش مو 👇\n\n۱. اول ببین مال تو کدومه: یهو و دسته‌دسته بعد از یه شوک (استرس، مریضی، زایمان، رژیم سخت)، یا آروم‌آروم کم‌پشت شدن فرق سر و شقیقه‌ها\n۲. آزمایش خون بده: شمارش خون، فریتین (ذخیره‌ی آهن)، تیروئید، ویتامین D و B12\n۳. پروتئین کافی بخور و رژیم خیلی سخت نگیر\n۴. موهاتو سفت نبند، سشوار و اتوی داغو کم کن\n۵. ریزش ارثی؟ Minoxidil (ماینوکسیدیل) موضعی، هر روز. ماه اول ممکنه یه کم بیشتر بریزه. چند ماه طول می‌کشه و فقط تا وقتی جواب می‌ده که ادامه بدی\n۶. برای آقایون Finasteride (فیناستراید) هم هست، فقط با نسخه‌ی پزشک. اگه خلقت عوض شد، قطعش کن و به پزشکت بگو\n۷. مکمل فقط وقتی کمبود داری. بیوتین بی‌دلیل نخور، جواب بعضی آزمایش‌ها مثل تیروئیدو به‌هم می‌زنه\n\nخانم باردار نه Minoxidil بزنه، نه به قرص Finasteride دست بزنه. جای خالی گرد تو سرت افتاده، یا پوست سرت قرمز، دردناک یا براقه؟ زودتر برو پیش متخصص پوست. بعد از یه شوک هم شش ماه تا یه سال بهش وقت بده."
+      },
+      "en": {
+        "title": "Hair loss",
+        "keywords": [
+          "hair",
+          "hair loss"
+        ],
+        "site": "https://www.novabeautyclinic.com/post/hair-loss-guide-fa",
+        "text": "Here's your hair loss plan 👇\n\n1. Work out which kind it is: sudden shedding in clumps after a shock (stress, illness, giving birth, a strict diet), or slow thinning at the parting and temples\n2. Get a blood test: full blood count, ferritin (iron stores), thyroid, vitamin D and B12\n3. Eat enough protein and avoid very strict diets\n4. Don't tie your hair tight; use hot dryers and straighteners less\n5. Hereditary thinning? Topical minoxidil every day. Shedding can rise a little in the first month. It takes a few months and only works while you keep using it\n6. For men there is also finasteride, on prescription only. If your mood changes, stop it and tell your doctor\n7. Supplements help only if you are low. Don't take biotin without a reason; it can upset some blood tests, thyroid included\n\nPregnant women should not use minoxidil or handle finasteride tablets. Round bald patches, or a red, sore or shiny scalp? See a dermatologist soon. After a shock, give it six months to a year."
       }
     }
   }
